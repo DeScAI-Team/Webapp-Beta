@@ -1,0 +1,1346 @@
+
+
+Citation:Sansone, L.; Milani, F.;
+Fabrizi, R.; Belli, M.; Cristina, M.;
+Zagà, V.; de Iure, A.; Cicconi, L.;
+Bonassi, S.; Russo, P. Nicotine: From
+Discovery to Biological Effects.Int. J.
+Mol. Sci.2023,24, 14570.
+https://doi.org/10.3390/
+ijms241914570
+Academic Editor: Yuri N. Utkin
+Received: 8 August 2023
+Revised: 21 September 2023
+Accepted: 23 September 2023
+Published: 26 September 2023
+Copyright:©  2023  by  the  authors.
+Licensee   MDPI,   Basel,   Switzerland.
+This  article  is  an  open  access  article
+distributed    under   the    terms   and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).
+ 
+International Journal of 
+Molecular Sciences
+Review
+Nicotine: From Discovery to Biological Effects
+Luigi Sansone
+1,2
+, Francesca Milani
+3
+, Riccardo Fabrizi
+3
+, Manuel Belli
+1,2
+, Mario Cristina
+1,4
+, Vincenzo Zagà
+5
+,
+Antonio de Iure
+1,6
+, Luca Cicconi
+3
+, Stefano Bonassi
+1,3
+and Patrizia Russo
+1,2,
+*
+1
+Department of Human Sciences and Quality, Life Promotion San Raffaele University, Via di Val Cannuta 247,
+00166 Rome, Italy; luigi.sansone@uniroma5.it (L.S.); manuel.belli@sanraffaele.it (M.B.);
+mario.cristina@sanraffaele.it (M.C.); antonio.deiure@sanraffaele.it (A.d.I.); stefano.bonassi@sanraffaele.it (S.B.)
+2
+MEBIC Consortium, San Raffaele University, 00166 Rome, Italy
+3
+Clinical and Molecular Epidemiology, IRCCS San Raffaele Roma, Via di Val Cannuta 247, 00166 Rome, Italy;
+francesca.milani@studenti.uniroma5.it (F.M.); riccardo.fabrizi@sanraffaele.it (R.F.);
+luca.cicconi@sanraffaele.it (L.C.)
+4
+Department of Molecular Medicine, University La Sapienza, Viale del Policlinico 155, 00161 Rome, Italy
+5
+Italian Society of Tabaccology (SITAB), 00136 Bologna, Italy; vincenzo.zaga@icloud.com
+6
+Experimental Neurophysiology IRCCS San Raffaele Roma, Via di Val Cannuta 247, 00166 Rome, Italy
+*Correspondence: patrizia.russo@uniroma5.it
+Abstract:
+Nicotine, the primary psychoactive agent in tobacco leaves, has led to the widespread use
+of tobacco, with over one billion smokers globally.  This article provides a historical overview of
+tobacco and discusses tobacco dependence, as well as the biological effects induced by nicotine on
+mammalian cells. Nicotine induces various biological effects, such as neoangiogenesis, cell division,
+and proliferation, and it affects neural and non-neural cells through specific pathways downstream
+of nicotinic receptors (nAChRs). Specific effects mediated byα7 nAChRs are highlighted. Nicotine is
+highly addictive and hazardous. Public health initiatives should prioritize combating smoking and its
+associated risks. Understanding nicotine’s complex biological effects is essential for comprehensive
+research and informed health policies. While potential links between nicotine and COVID-19 severity
+warrant further investigation, smoking remains a significant cause of morbidity and mortality globally.
+Effective public health strategies are vital to promote healthier lifestyles.
+Keywords:nicotine; nicotinic receptor; tobacco; dependence; cell proliferation; neo-angiogenesis;
+cognition; lung cancer; cardiovascular diseases
+1. Introduction
+To introduce nicotine and discuss its biological effects, it is necessary to mention
+tobacco, since nicotine is the psychoactive agent found in tobacco leaves. Currently, there
+are over one billion smokers worldwide, making tobacco the second most commonly used
+psychoactive substance [1]. Smokers become addicted to nicotine through the consumption
+of cigarettes or cigars. This addiction is referred to as tobacco dependence in the Interna-
+tional Classification of Diseases, Tenth Revision (ICD-10), or tobacco use disorder in the
+Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition [2]. Besides nicotine,
+other components found in cigarettes, such as flavorings and non-nicotine compounds, can
+influence the addictive potential of tobacco [3].
+This review is organized into several sections, beginning with the history of tobacco,
+followed by a discussion of the characteristics of nicotine, including a botanical overview
+of the tobacco plant, an examination of nicotine as a secondary metabolite, and conclud-
+ing with an exploration of the chemical, physical, and biological properties of nicotine.
+Nicotine isintricate and multifaceted, encompassing historical, pharmacological, biological,
+and behavioral dimensions. The novelty of this review lies precisely in providing a com-
+prehensive description of nicotine within a single piece of work. The purpose is to evaluate
+the impact of nicotine as a negative biological agent on human health by examining all
+Int. J. Mol. Sci.2023,24, 14570. https://doi.org/10.3390/ijms241914570https://www.mdpi.com/journal/ijms
+
+Int. J. Mol. Sci.2023,24, 145702 of 20
+its aspects to understand the reasons for its usage and spread. While much is known of
+the role of nicotine as a psychotropic agent and its impact on neurocircuits [2,4–9], its
+role in human carcinogenesis remains controversial.  The availability of data regarding
+the genotoxic effects of nicotine, including sister chromatid exchange,chromosome aber-
+ration, and induction of DNA double-strand breaks in mammalian cells, is not yet
+sufficient[10–13]. On the other hand, as outlined in Section 2.4, the role of nicotine in cell
+proliferation, especially in tumor cells, is well documented, supporting the hypothesis of
+its role as a promoting agent in the process of human carcinogenesis [14–31].
+Studies have demonstrated that nicotine alters the expression of microRNAs (miRNAs)
+in various smoking-related disorders and exerts its effects through miRNA-related path-
+ways [32,33]. In a recent review [32], a comprehensive summary was provided of all the
+miRNAs influenced by nicotine and the activity of nAChRs. This influence leads to subse-
+quent changes in the expression of target genes. Importantly, alterations in miRNA expres-
+sion can have both protective effects, such as the activation of anti-inflammatory processes,
+and detrimental effects, including those associated with conditions like atherosclerosis and
+Alzheimer’s disease.
+Perinatal exposure to tobacco smoke and nicotine has been linked to a multitude of epi-
+genetic changes, such as modified DNA methylation of genes in offspring. These changes
+are associated with various conditions, including cancer, Alzheimer’s disease, addiction,
+diabetes, and neural development. This suggests that perinatal nicotine exposure could
+potentially influence development and increase the risk of disease development through
+altered DNA methylation patterns. Additionally, prenatal exposure to nicotine has been
+associated with changes in miRNA signaling linked to inflammatory responses, which are
+correlated with lower birth weights and disrupted lung development. Both of these factors
+are connected to developmental exposure to nicotine and tobacco [33].
+Developmental exposure to nicotine also leads to changes in histone methylation in
+the brain and alterations in dendritic complexity, contributing to mental health issues such
+as depression, addiction, and ADHD. The negative impacts of prenatal nicotine exposure
+can extend into adulthood, implying that developmental exposure to nicotine can have
+enduring implications for one’s health.
+1.1. History of Tobacco
+The history of tobacco has its roots in various ancient civilizations.  Officially, the
+recorded history of tobacco is considered to have commenced with the encounter between
+Christopher Columbus and the indigenous people of the New World in 1492. During their
+interactions in the Bahamas, the Lucayan, Taíno, and Arawak people presented Columbus
+and his crew with dried tobacco leaves [34]. However, there are indications suggesting the
+existence of tobacco even prior to this encounter. In 1976, Michèle (Layer-)Lescot discovered
+fragments of tobacco leaves in the remains of Ramses II (1279-1213 BCE), the Egyptian
+pharaoh [35]. Similarly, a German research team reported the identification of psychoactive
+substances, including nicotine, in Egyptian mummies dating from 1070 BCE to 395 CE [36].
+The explanations regarding the presence of tobacco in Egyptian mummies do not account
+for their post-excavation histories. In fact, the intricate story of the discovery of Ramses II’s
+mummy involves its movement to various tombs over the course of millennia, introducing
+the possibility of contamination and intervention.
+The consensus among researchers is that tobacco (genusNicotiana) originated in the
+Andes of South America around 6000 BCE [37]. Cultivated varieties of tobacco, including
+Nicotiana rusticaandNicotiana tabacum, characterized by larger leaves and higher nicotine
+content, spread to regions like Mesoamerica, the Caribbean, and parts of what is now
+the southeastern and southwestern United States.  However, the earliest archaeological
+evidence comes from a terracotta tobacco pipe discovered in the Banda region of West Africa,
+dating back to the 19th century BC. This dating is supported by gas chromatography/mass
+spectrometry (GC–MS) analysis of pipe residues, which identified peaks identical to those
+found in pure nicotine samples [38,39].
+
+Int. J. Mol. Sci.2023,24, 145703 of 20
+During the first millennium CE, Native Americans began incorporating tobacco into
+religious ceremonies and for medicinal purposes.  The Maya civilization,  for instance,
+utilized tobacco in recreational, ceremonial, and medicinal contexts. They even depicted
+individuals of high rank smoking cigars, and priests employing tobacco smoke in human
+sacrifices [40].
+The Toltecs, responsible for the establishment of the Aztec empire, adopted the smok-
+ing tradition from the Mayans. The Mayans, who inhabited the Mississippi Valley region,
+introduced the use of tobacco to neighboring tribes, leading to the incorporation of to-
+bacco smoking into their religious rituals. These tribes believed that their deity, Manitou,
+manifested through the ascending smoke [40].
+A Native American myth recounts the tale of a woman dispatched by the Great Spirit
+to rescue humanity.   As she journeyed,  wherever her right hand touched the ground,
+potatoes sprouted, and wherever her left hand touched, corn grew. When she paused to
+rest, tobacco plants began to flourish, symbolizing the earth’s abundance and fertility [40].
+These historical narratives highlight the enduring cultural and ritual importance of
+tobacco across various civilizations throughout history [41]. In Central America, an intricate
+system of religious and political practices evolved around tobacco. Over countless years, to-
+bacco has held a revered role within numerous Native American tribes, serving as a conduit
+for prayer, a symbol of reverence, a source of healing, and a means of protection. The use of
+tobacco was never meant for misuse and has never been employed for recreational pursuits.
+Table 1 presents the history of tobacco.
+Table 1.History of tobacco.
+YearsNoteReferences
+Around 6000 BCEIt is widely acknowledged that tobacco originated and began to grow in the Americas.[37]
+1492
+Cristoforo Colombo met Arawaks who offered them gifts, including their much valued dried
+leaves of tobacco.
+[34]
+1493
+Ramon Pane, a Catholic monk who accompanied Columbus on his second expedition to the
+West Indies, provided detailed descriptions of the practice of using snuff, a form of
+smokeless tobacco created by grinding tobacco leaves into a fine powder and typically
+inhaled through the nose. Pane is commonly acknowledged as the individual who
+introduced tobacco to Europe during this time.
+[41]
+1499
+Amerigo Vespucci noticed the curious habit of Native Americans chewing green leaves
+mixed with a white powder.
+[42]
+1518Fernando Cortez brought tobacco to Spain, as requested by Ramon Pane.[4]
+1530–1604
+The French Ambassador to Portugal, Jean Nicot de Villemain, introduced tobacco to
+Catherine de Medici, the queen consort and regent of France. Initially, Nicot sent snuff to
+help treat her son Francis II’s migraine headaches. Later, the queen referred to tobacco as
+“Herba Regina” or “Herba Medicea”. However, there is some confusion in sources: some
+assert that it cured Catherine’s own headaches by inducing sneezing.
+[4]
+1565
+Adam Lonicer, Adam Lonitzer or Adamus Lonicerus, in homage to Nicot, named the
+botanical speciesNicotianaand its product nicotine.
+[4]
+1571
+Nicolas Monardes, a physician in Seville, wrote a book on the history of medicinal plants of
+the new world,De Hierba Panacea, which stated that tobacco could cure 36 different ills.
+It became a standard medical textbook across Europe.
+[34]
+1588
+Thomas Harriot, also spelled Harriott, Hariot or Heriot, in Virginia, cited the health benefits
+of tobacco.
+[34]
+1600
+Tobacco was probably introduced to England by Sir John Hawkins and his crew, although
+legend reports that it was first used by Sir Francis Drake.
+There is a legend that Sir Walter Raleigh convinced Queen Elizabeth I to smoke.
+[42]
+29 October 1618
+The tradition that Raleigh smoked a pipe
+or two on the morning of his execution is well established.
+[34]
+
+Int. J. Mol. Sci.2023,24, 145704 of 20
+Table 1.Cont.
+YearsNoteReferences
+mid-1660s
+When the Great Plague struck London, people believed that smoking tobacco could protect
+them from infection. (The Great Plague was an outbreak of the bubonic plague that killed
+more than one-fifth of London’s population.) Eton, a school near the city, even made
+smoking a requirement in hopes of keeping the plague away.
+[42]
+1638Virginia became the primary supplier of tobacco to Western Europe.[34]
+1761
+British physician John Hill publishedWarnings against Excessive Use of Snuff, probably the
+first clinical study of the effects of tobacco. Hill warned snuff users that they were
+susceptible to nose cancer.
+[4]
+1776
+Tobacco was used by the revolutionaries as collateral for the loans they were getting
+from France.
+[4]
+1847
+Philip Morris was established in the UK. They were the first to start selling hand-rolled
+Turkish cigarettes.
+[4]
+1854–1856
+With the return of the veterans from the Crimean War (1854–1856), where soldiers learned to
+roll tobacco from the Turks, the cigarette spreads throughout Europe.
+[4]
+1881
+Invention of the cigarette-making machine by James Bonsack. He went into business with
+James ‘Buck’ Duke, and the American Tobacco Company was born.
+[4]
+1914–1918
+The use of cigarettes exploded during the First World War (1914–1918).
+Everywhere cigarettes were called “soldier’s smoke”.
+[4]
+1924
+Phillip Morris began marketing Marlboro as a women’s cigarette, dubbed “Mild as May!”
+To combat this publicity, the American Tobacco Company, manufacturer of the Lucky Strike
+brand, began marketing its cigarettes to women and gained 38% of the market. Lucky Strike
+urged customers to “Look for a Lucky instead of a sweet”.
+[4]
+1925–1935The smoking rate among teenagers triples.[4]
+1940
+Americans smoked 2558 cigarettes per person per year, 2.5 times their consumption in 1930;
+in addition, 7121 cases of lung cancer were reported.
+[4]
+1941
+Ochsner and DeBakey reported a correlation between the increase in tobacco sales and the
+increasing prevalence of lung cancer, concluding that the latter was mainly due to tobacco.
+[4]
+1939–1945During the Second World War (1939–1945), cigarette sales peaked.[4]
+1952–today
+Tobacco is classified as a cancer-causing agent due to the presence of various compounds
+that are considered carcinogenic to humans (at least 70 known to cause cancer,
+Tobacco-specific nitrosamines (TSNAs), and
+Polycyclic aromatic hydrocarbons (PAHs))
+[4]
+2023
+•Tobacco is responsible for the deaths of up to half of its users.
+•Annually, tobacco claims the lives of over 8 million individuals, which includes 1.3
+million non-smokers exposed to second-hand smoke.
+•Approximately 80% of the world’s 1.3 billion tobacco consumers reside in low- and
+middle-income countries.
+•In the year 2020, the prevalence of tobacco use was 22.3% of the global population,
+including 36.7% of men and 7.8% of women.
+•
+To combat the tobacco epidemic, WHO Member States embraced the WHO Framework
+Convention on Tobacco Control (WHO FCTC) in 2003.
+•Currently, this treaty has garnered the participation of 182 countries.
+•The WHO MPOWER measures are aligned with the WHO FCTC and have
+demonstrated their effectiveness in saving lives and reducing costs related to averted
+healthcare expenditures.
+[43]
+1.2. Tobacco Plant
+Tobacco is derived from various species ofNicotiana, belonging to the botanical family
+Solanaceae(the nightshade family).  Among these,Nicotiana tabacumstands as the most
+extensively cultivated species. This plant is identifiable by its short visco-glandular hairs
+and the release of a yellow secretion containing nicotine [44].
+
+Int. J. Mol. Sci.2023,24, 145705 of 20
+TheSolanaceaefamily constitutes a monophyletic group encompassing approximately
+99 genera and around 3000 species. This family displays a wide array of diversity in terms
+of habitats, morphology, and ecology. Although its distribution spans the globe, the highest
+biodiversity is concentrated in the Americas [45].
+The genusNicotianawas named by Linnaeus in tribute to Jean Nicot, a French diplomat
+who introduced tobacco seeds from Portugal to France in the 16th century [46]. Initially, Lin-
+naeus classified fourNicotianaspecies, all indigenous to the Americas.  Later, Lehmann
+incorporated 21 species originating from Australia. George Don further categorized the
+family into four sections based on flower shape and color.  The taxonomic details of the
+genus, encompassing the distribution, morphology, and cytology of known species, were
+meticulously documented in the Goodspeed monograph [47,48]. Goodspeed divided the
+genus into three subgenera and identified 60 species, including several novel species from
+Australia, Africa, and South America.
+Nicotiana tabacumis a perennial or robust annual herbaceous plant that can reach
+heights of 1–2 m.  It features ovate to lanceolate leaves arranged spirally along its stem.
+Nicotiana tabacumis an allotetraploid, likely arising from the hybridization ofNicotiana
+sylvestris, Nicotiana tomentosiformis, and possiblyNicotiana otophora[48].
+1.3. Nicotine as Secondary Metabolite
+The general metabolism in an organism includes all metabolic pathways essential for
+its growth and development. In contrast, specialized metabolites or secondary metabolites
+(SM) are low-molecular-weight natural products with a narrow taxonomic distribution.
+They are often synthesized in cells or tissues after active growth has ceased.  SMs are
+typically non-essential for normal growth, development, or reproduction. Their functions,
+such as pigments and perfumes, include attracting pollinators. SMs encompass a diverse
+group  of  natural  products  synthesized  by  plants,  fungi,  bacteria,  algae,  and  animals.
+They are generally classified into three main groups: terpenes (including plant volatiles,
+cardiac glycosides, carotenoids, and sterols), phenolic compounds (such as phenolic acids,
+coumarins, lignans, stilbenes, flavonoids, tannins, and lignins), and nitrogen- or sulfur-
+containing compounds (such as alkaloids and glucosinolates).   SMs play key roles in
+functions including defense against herbivores and microbial pathogens, UV protection,
+pollinator attraction, and fertility.  They are produced at the highest levels during the
+transition from active growth to differentiation [49,50].
+Nicotine is produced as a defense against predatory insects. Its biosynthesis and aerial
+accumulation typically increase after herbivore or insect attack, wounding, or jasmonate
+treatment of the leaf. Experimental evidence supports the hypothesis that tobacco alkaloids,
+including nicotine, are synthesized in the roots and then transported to the leaves (the site
+of herbivore or insect attack) through the xylem stream, where they accumulate significantly.
+In the past, nicotine was used as a pesticide worldwide, including in the United States,
+until its ban in the mid-1960s [49,50].
+During evolution, herbivores and insects develop mechanisms of resistance to nico-
+tine.  Notably, the tobacco hornworm (Manduca sexta) from theSphingidaefamily is the
+only insect that is unaffected by nicotine’s negative effects.  Its defense system against
+nicotine involves carrying an altered amino acid sequence of the receptor, limiting nico-
+tine’s affinity for its receptors, and possessing a functional equivalent of a blood–brain
+barrier. Astrocytes enveloping neurons express nicotine-binding proteins, acting as scav-
+engers and releasing nicotine into the surrounding hemolymph, protecting the neurons [51].
+Manduca sextaconverts nicotine into metabolites via cytochrome P450 6B46 (CYP6B46),
+which is known for its unique role in perceiving signaling molecules of plant defense
+responses [52].  These metabolites are then transported from the gut to the hemolymph,
+reconverted to nicotine, and released into the air as a deterrent to spiders, termed “toxic
+halitosis”.  However, the braconid waspCotesia congregatacan lay its eggs in the bodies
+of hornworms, and its larvae feed internally on them, despiteManduca sexta’s ability to
+metabolize nicotine and use it as a defense against predators.
+
+Int. J. Mol. Sci.2023,24, 145706 of 20
+2. Nicotine
+Nicotine is classified as a tertiary amine consisting of a pyridine and a pyrrolidine
+ring.  It is primarily present in the (S)-nicotine form, and can occur in concentrations as
+high as 3% in dried leaves of the tobacco plant (Nicotiana tabacum).  In the lesser-known
+“Aztec tobacco” (Nicotiana rustica), nicotine concentrations can be notably higher, extending
+to levels as high as 14% [53]. Table 2 provides an overview of the chemical, physical, and
+toxicological information pertinent to nicotine [54–58].
+Table 2.Nicotine: chemical, physical, and toxicological data. Adapted from [54].
+CharacteristicDescriptionReferences
+CAS Name(-)-Nicotine[54]
+CAS Registry Number
+®
+54-11-5[54]
+Other Names
+for This Substance
+Pyridine, 3-[(2S)-1-methyl-2-pyrrolidinyl]-.
+Pyridine, 3-(1-methyl-2-pyrrolidinyl)-, (S)-.
+3-[(2S)-1-Methyl-2-pyrrolidinyl]pyridine.
+(-)-3-(1-Methyl-2-pyrrolidyl)pyridine.
+Nicotine.
+[54]
+Chemical Specification and Classes
+Bicyclic molecule characterized by a pyridine cycle and a pyrrolidine cycle existing in
+natures only in the S shape (i.e., levogyre). Biological Agents -> Plant Toxins.
+[54]
+Physical Description
+Nicotine appears as a colorless to light yellow or brown liquid.
+Combustible.
+Produces toxic oxides of nitrogen during combustion.
+Fish-like odor when warm.
+Chemical formula: C
+10
+H
+14
+N
+2
+, M W: 162.234
+[55]
+Physical Characteristics
+Boiling Point: 247
+◦
+C; 125 deg at 18 mm Hg or 476.1
+◦
+F at 745 mmHg.
+Melting Point:−79
+◦
+C or 110
+◦
+F.
+Flash Point: 95
+◦
+C or 203
+◦
+F.
+Solubility: miscible with water below 60
+◦
+C; very sol in alcohol, chloroform, ether,
+petroleum ether, kerosene, oils.
+Density: 1.00925 at 20
+◦
+C/4
+◦
+C or 1.0097 at 68
+◦
+F.
+Vapor Density: 5.61 (Air = 1).
+Vapor Pressure: 0.038 mm Hg at 25
+◦
+C or 1 mmHg at 143.24
+◦
+F.
+Autoignition Temperature: 240
+◦
+C or 471
+◦
+F.
+[55]
+SMILESCN1CCC[C@H]1C1=CC=CN=C1[55]
+IUPAC (InChI)
+InChI=1S/C10H14N2/c1-12-7-3-5-10(12)9-4-2-6-11-8-9/h2, 4, 6, 8, 10H, 3, 5, 7H2,
+1H3/t10-/m0/s1 check
+Key: SNICXCGAKADSCV-JTQLQIEISA-N
+[55]
+Natural Source and Chemical Isolation
+Synthesized as secondary metabolite by plants of the familySolanaceae, genusNicotiana,
+speciesNicotiana tabacum.
+[55]
+Absorption
+Across biological membranes depends on pH.
+Nicotine is a weak base, with a pKa of 8.0.
+[55]
+Metabolism
+Metabolized in the liver, principally to cotinine, which in turn is metabolized to trans-30
+-hydroxycotinine excreted renally. In smokers, more than 90% of the nicotine dose is
+accounted for by eight metabolites: nicotine N-oxide, nicotine glucuronide, cotinine,
+cotinine glucuronide, cotinine N-oxide, 3
+′
+-hydroxycotinine,
+3
+′
+-hydroxycotinine glucuronide.
+[55]
+Human Lethal Dose (LD
+100
+)
+No consensus on the human LD
+100
+for adults of 60 mg, resulting in approximately 180
+μg L
+−1
+plasma concentration.
+[56,57]
+Nicotine in One Tobacco Cigarette
+11.9–14.5 mg of nicotine.
+On average, a person only absorbs 1–1.5 mg of nicotine from a single stick.
+[58]
+2.1. Nicotinic Acetylcholine Receptors (nAChRs)
+Nicotinic acetylcholine receptors (nAChRs) are members of the superfamily of pen-
+tameric ligand-gated ion channels, also known as Cys-loop receptors. This name is derived
+from the presence of conserved residues flanked by linked cysteines at the N-terminal do-
+main of each subunit. These receptors are well conserved from plants to mammals [59–61].
+Each pentamer of nAChRs consists of an extracellular domain (ECD), a transmem-
+brane  domain  (TMD)  with  a  central  ion  channel,  and  an  intracellular  domain  (ICD).
+
+Int. J. Mol. Sci.2023,24, 145707 of 20
+Cys-loop receptorscan form both homo- (composed of five identical subunits) and het-
+eropentameric (composed of at least oneαand oneβsubunit) configurations, with the five
+subunits arranged symmetrically around a central channel axis.  Based on their subunit
+composition and physiological function, nAChRs can be divided into two main classes:
+muscle type and neuronal type [62].
+The International Union of Basic and Clinical Pharmacology Committee on Recep-
+tor Nomenclature and Drug Classification (NC-IUPHAR [61]) provides a nomenclature
+and classification scheme for nAChRs based on the subunit composition of known recep-
+tor subtypes [63,64].  Human neuronal nAChRs consist of 11 subunits (eightαsubunits:
+α2–α7,α9–α10; and threeβsubunits:β2–β4), which generate a limited number of dis-
+tinct pentameric subtypes.  However, theα7 andα9 subunits typically form homopen-
+tamers, althoughα9 may interact withα10 subunits to form heteropentamers (α9–α10).
+Specifically, intissues such as the human basal forebrain,α7–β2 heteromers are expressed.
+Theα2–α6 andβ2–β4 subunits exclusively form heteromers. Allαsubunits are involved
+in forming the ligand-binding site, and at least twoαsubunits are required for the receptor
+to be functional [65].
+Despite their diversity, all mammalian neuronal nAChR subtypes are permeable to
+Na
++
+, K
++
+, and Ca
+2+
+ions.  nAChR can exist in different conformational states, including
+closed, open and conducting (activated by ligand binding), and desensitized (closed and
+unresponsive to ligand binding).  The physiological ligand for nAChRs is acetylcholine
+(ACh).  When ACh or nicotine (receptor agonist) binds to the receptor, the ion channel
+briefly opens, allowing cation flow and altering the membrane potential, typically resulting
+in depolarization. The channel can then return to its resting state (closed and responsive to
+activation) or enter a desensitized state, where it is unresponsive to ACh, nicotine, or other
+agonists [66–68].
+Although nAChRs are expressed throughout the body, we will focus on their presence
+in neural and non-neuronal tissues. Neuronal nAChRs are found in nearly every region of
+the brain, both pre- and post-synaptically, and can be located on axon terminals, axons, den-
+drites, and somata. On the other hand, non-neuronal nAChRs are expressed on epithelial,
+endothelial, and immunological cells [69–73].
+nAChRs play diverse roles, depending on their tissue location.  In neural tissues,
+they are involved in cognition, addiction, and cell growth. For example, they have been
+implicated in cognitive processes,  addiction-related mechanisms,  and cellular growth
+regulation.  In non-neuronal tissues, nAChRs contribute to various functions including
+inflammation, immunity, and cell growth regulation [69–73].
+Furthermore,  recent  studies  have  also  explored  the  potential  involvement  of
+nAChRs in COVID-19 severity. While the specific mechanisms and implications are
+still  being  investigated,  there  is  emerging  evidence  linking  nAChRs  to  COVID-19
+pathophysiology [54,74–79].
+2.2. Nicotine and nAChRs
+nAChRs can exist in different conformational states: (i) closed and able to be activated
+by ligands such as Ach or nicotine; (ii) open and conducting to small cations; and (iii) de-
+sensitized, closed, and unresponsive to ligand activation. When ACh or nicotine binds to
+an nAChR in the open channel state, it rapidly evokes depolarization, allowing cation flux
+within milliseconds. Subsequently, a gradual decrease in agonist-evoked current indicates
+channel closure.  Prolonged exposure to agonists leads to the desensitization of nAChR,
+rendering them non-functional [80]. The subunit composition of nAChRs determines the
+kinetics of these conformational states, the selective cationic permeability of the ion channel
+pore, and the pharmacological affinities for various agonists. Different nAChR subtypes
+exhibit distinct functional responses to nicotine. For instance, (α4β2)
+2
+β2 receptors are con-
+sidered to be high-affinity receptors, while (α4β2)
+2
+α4 receptors are classified as low-affinity
+receptors. Activation of nAChRs can mediate long-term modifications of cellular functions
+through specific signaling pathways [80,81]. One prominent signaling pathway involving
+
+Int. J. Mol. Sci.2023,24, 145708 of 20
+nAChRs, particularlyα7 nAChRs, is the generation of complex Ca
+2+
+-mediated signals.
+These signals can involve various enzymes and kinases, such as adenylyl cyclase, protein
+kinase A and/or C, Ca
+2+
+-calmodulin-dependent kinase, and phosphatidylinositol 3-kinase
+(PI3K) [82].  In brief,  nicotine binding to homomeric (α7 orα9) or heteromeric (α4β2)
+nAChRs in the concentration range of 10
+−8
+to 10
+−6
+M leads to the opening of receptor
+gates, enabling the influx of ions into the cytoplasm.  This ion flow induces subsequent
+membrane depolarization, which then triggers the opening of voltage-gated Ca
+2+
+chan-
+nels.  As a result, there is a further elevation in intracellular Ca
+2+
+levels.  The influx of
+Ca
+2+
+activates downstream signal transduction pathways. In the central nervous system
+(CNS), both homomeric and heteromeric receptors, when stimulated by nicotine, release
+DA, contributing to the onset of addiction [80–82].  In the case ofα7nAChR activation
+by nicotine, it prompts the release of serotonin, mammalian bombesin, as well as stress
+neurotransmitters like adrenaline and noradrenaline. However, in non-neuronal cells, these
+neurotransmitters play a role in fostering the growth of various cancer types.  This can
+occur through direct activation of intracellular signaling pathways (PKC, AKT, ERK) or
+indirect release of factors that influence proliferation, migration, and angiogenesis (such
+as epidermal growth factor (EGF) and vascular endothelial growth factor (VEGF)) [80–82].
+On the other hand, the activation of heteromericα4β2nAChRs by nicotine in non-neuronal
+cells prompts the release of the neurotransmitterγ-aminobutyric acid (GABA). Importantly,
+GABA exhibits a tumor suppressor function for several types of cancer. Interestingly, in
+neuronal cells, the activation ofα4β2nAChRs by nicotine contributes to the development of
+addiction [8]. This passage highlights the complex and diverse effects of nicotine binding
+to different nAChRs and the subsequent outcomes on neurotransmitter release, signaling
+pathways, and cellular responses in both neuronal and non-neuronal cells.
+In summary, as reported in the previous paragraphs, AChRs mediate the effects of
+their physiological agonist, acetylcholine, as well as those of the external agonist nicotine.
+Dysregulation of AChRs and their downstream signaling pathways can contribute to the
+development of various diseases.
+2.3. Nicotine and Biological Effects
+Nicotine induces various biological effects, as summarized in Table 3.
+Table 3.Principal biological effects induced by nicotine.
+Biological EffectsCommentsReferences
+SUDs: Addictive Properties
+Involve the integration of contrasting signals from multiple brain regions that
+process reward and aversion, attributed to the mesolimbic pathway.
+[4–9]
+Senescence and Atherosclerosis
+Nicotine increases MAPK signaling, inflammation, and oxidative stress
+through NADPH oxidase 1 (Nox1) to induce vascular smooth muscle cell
+(VSMC) senescence.
+The accumulation of senescent VSMCs increases the pathogenesis of
+atherosclerosis by promoting an unstable plaque phenotype.
+[83]
+Vascular Dysfunction
+Nicotine induces vascular remodeling through its effects on proliferation,
+migration and matrix reduction.
+Acute effects: myocardial infarction, stroke and sudden cardiac death.
+Chronic effects: inflammation, thrombogenesis, endothelial dysfunction,
+hemodynamic stress, arrythmogenesis, insulin resistance and
+lipid abnormalities.
+[84]
+COVID-19
+Smoking is a potential risk factor for COVID-19 since nicotine upregulates
+ACE2 expression.
+[74–79]
+
+Int. J. Mol. Sci.2023,24, 145709 of 20
+Table 3.Cont.
+Biological EffectsCommentsReferences
+Memory and Cognition
+Nicotine administration can improve cognitive impairment in Alzheimer’s
+disease and Parkinson’s disease.
+Nicotine may also activate thyroid receptor signaling pathways to improve
+memory impairment caused by hypothyroidism.
+In healthy individuals, nicotine improves memory impairment caused by sleep
+deprivation by enhancing the phosphorylation of calmodulin-dependent
+protein kinase II.
+[85,86]
+Immune System
+Inhibits innate and acquired immunity.
+Chronic exposure of nicotine plays a critical role in initiating neutrophil
+recruitment and premetastatic niche formation by skewing neutrophil toward
+a tumor-supporting phenotype.
+[85]
+Anti-Inflammatory Function of
+the Vagus Nerve
+Recent studies indicate that the vagus nerve can modulate the immune
+response and control inflammation through a ‘nicotinic anti-inflammatory
+pathway’ dependent on theα7 nAChR.
+Nicotine has been used in clinical trials for the treatment of ulcerative colitis.
+[85]
+Autoimmune Disease
+Multiple sclerosis: nicotine slows down the demyelination process.
+Rheumatoid arthritis: treatment with nicotine could reduce some of the
+hematological and biochemical parameters of rats.
+Sarcoidosis: nicotine increases T.reg levels and decreases TLR2 and
+TLR9 expression.
+Inflammatory bowel disease: decreases inflammatory cytokines.
+Type I diabetes: balance Th1/Th2 ratio. Increases Th1 related cytokines.
+[85]
+Cancer
+Nicotine promotes angiogenesis, proliferation, and epithelial–mesenchymal
+transition and growth and metastasis of tumors. Different reviews have
+explored this association in detail.
+[14–31]
+The biological effects of nicotine are diverse, and include both negative effects on the
+cardiovascular system and addiction (now classified as Substance Use Disorders) [2], as well
+as positive effects such as enhancing cognitive function in individuals with Alzheimer’s
+disease [86].   A significant portion of the clinical phenotype observed in Alzheimer’s
+disease (AD) occurs through nAChRs.  Degeneration of cholinergic neurons, combined
+with aberrant nAChR expression and activation partially through amyloid-beta peptide
+(Aβ)-nAChR leads to the upregulation of pro-inflammatory pathways and subsequently
+progressive cognitive decline in AD. Interestingly, the cholinergic anti-inflammatory path-
+way is also mediated throughα7-nAChR, in particular. Thus, agonists of these receptors
+will likely exert pro-cognitive benefits through multiple mechanisms, including stimulating
+the cholinergic pathway, modulating inflammation, and buffering the effects of amyloid.
+Despite this promising theoretical use, trials thus far have been complicated by adverse
+effects or minimal improvement [14,87–89].
+The most well-known aspect is the involvement of nicotine in addiction phenomena,
+craving, and reward processes, as discussed in various reviews [4–9].  Benowitz, in his
+seminal review [7] and subsequent works [9,90], provides a comprehensive explanations
+of these phenomena. In summary, nicotine interacts with nAChR, initiating the release of
+neurotransmitters—predominantly dopamine (DA), but also norepinephrine, acetylcholine,
+serotonin, GABA, glutamate, and endorphins—which subsequently induce sensations of
+pleasure, stimulation, and mood modulation. Activation of these receptors also leads to
+the establishment of new neural pathways (neural plasticity) and, in conjunction with
+environmental cues,  behavioral conditioning.   Following nicotine activation,  nAChRs
+ultimately undergo desensitization, resulting in short-term tolerance to nicotine and dimin-
+ished satisfaction from smoking. During periods between cigarette consumption or after
+discontinuing tobacco use, brain nicotine levels decline, causing reductions in DA and other
+neurotransmitters, accompanied by withdrawal symptoms like cravings. In the absence of
+
+Int. J. Mol. Sci.2023,24, 1457010 of 20
+nicotine, nAChRs regain their sensitivity to nicotine and are reactivated in response to a
+new dose.
+A new emerging role of nicotine is being observed in relation to human diseases,
+particularly in the context of COVID-19. Previous studies have demonstrated that nicotine,
+when present alongside SARS-CoV-2 [54,79], intensifies the cytopathic effects of SARS-CoV-
+2. This leads to an escalation in the levels of inflammatory cytokines such as TNF-α, IL6,
+IL8, and IL10, causing significant cellular damage and even cell death. These detrimental
+outcomes exhibit characteristics akin to pyroptosis and necroptosis. It is worth noting that
+these severe consequences are notably linked to nicotine’s capacity to activateα7-nicotinic
+receptors (α7-nAChR), consequently heightening ACE2 activity [78].
+Importantly,  these  effects  did  not  manifest  in  the  presence  of  anα7-nAChR
+antagonist  (e.g.,  bungarotoxin)  or  in  cells  whereα7-nAChR  expression  was  sup-
+pressed[54,91].A systematicreview  and  meta-analysis  were  conducted  to  investigate
+the association between current smoking and the progression of coronavirus disease 2019
+(COVID-19). The study analyzed the impact of cigarette smoking on various COVID-19
+outcomes, including hospitalization, severity, and mortality. The analysis was conducted
+up until 23 February 2022.  The results of the study suggest that the risk of COVID-19
+progressing to more severe conditions and leading to mortality is 30–50% higher for both
+current and former smokers compared to individuals who have never smoked [77].
+In a separate study, Williamson et al. [92] analyzed data from 17,278,392 adults in
+the UK. They identified a significant risk of death in patients with severe asthma (defined
+as asthma requiring recent use of oral corticosteroids) and those with respiratory dis-
+eases.Patients withchronic obstructive pulmonary disease (COPD) also exhibited worse
+outcomes upon contracting COVID-19, despite potentially not having a higher risk of
+contracting the virus initially [92]. Notably, the expression of ACE-2 (the potential receptor
+for SARS-CoV-2) was notably elevated in COPD patients when compared to control sub-
+jects. Additionally, among current smokers, ACE-2 expression was higher than in former
+and never smokers [78]. These findings strongly indicate that the upregulation of ACE2
+resulting from nicotine exposure is contingent upon the activation ofα7-nAChR.
+Finally, in an Italian population, a borderline significant elevated risk of higher COVID-
+19 severity was observed among individuals who had ever used e-cigarettes containing
+nicotine, as compared to those who had never used e-cigarettes (adjusted odds ratio 1.60;
+95% confidence interval, 0.96–2.67) [76].
+Several natural compounds have been analyzed for their ability to counteract the
+effects induced by nicotine [93–95]. The following compounds appear to be of potential in-
+terest:
+1.Proanthocyanidins (PCs) and anthocyanins (ACNs) are the predominant flavonoid
+pigments that are widely distributed in plants, and are known for their therapeutic po-
+tential in addressing certain chronic diseases. Treatment with non-toxic concentrations
+of PCs and ACNs exhibits diverse effects against nicotine-induced non-small-cell lung
+cancer (NSCLC), encompassing anti-proliferative, anti-migratory, anti-metastatic, anti-
+invasive, and anti-angiogenic effects, as well as induction of apoptosis and autophagy.
+The utilization of PC-rich extracts derived from grape seeds and/or Cinnamomi
+Cortex, in conjunction with radiation or chemotherapy, holds promise for yielding
+anti-proliferative, anti-inflammatory, and apoptotic benefits against nicotine-induced
+NSCLC. Moreover, compounds such as delphinidin and cyanidin exhibit the potential
+to enhance apoptotic and autophagic activity by augmenting the chemosensitivity
+and/or radiosensitivity of NSCLC cells [93].
+2.Quercetin stands as a safe and natural compound with substantial potential to ad-
+dress cigarette-smoking-induced chronic obstructive pulmonary disease (CS-COPD).
+Quercetin prevents CS-COPD and mitigates airway remodeling through a range
+of mechanisms, including its antioxidant, anti-inflammatory, and immunomodula-
+tory properties,  as well as anti-cellular senescence,  modulation of mitochondrial
+autophagy, and regulation of gut microbiota. Quercetin exhibits potential synergistic
+
+Int. J. Mol. Sci.2023,24, 1457011 of 20
+effects when combined with beta-agonists and M-receptor antagonists, corticosteroids
+and roflumilast, antibiotics, and N-acetylcysteine (NAC). This collaboration enhances
+bronchodilatory, anti-inflammatory, antibacterial, and antiviral effects [94].
+3.Scutellaria baicalensisand its flavone compounds exhibit therapeutic effects in nicotine-
+induced NSCLC. These therapeutic effects against NSCLC cells, activated by nicotine
+viaα7nAChR, stem from their capacity to impede proliferation, invasion, migration,
+metastasis, and angiogenesis.  Furthermore, they induce apoptosis, halt cell cycle
+progression, and trigger autophagy by inhibiting the signaling pathways implicated
+in NSCLC development.  Consequently, targetingα7nAChR and its downstream
+signaling pathways using flavone compounds holds promise for the development
+of  drugs  to  counter  nicotine-induced  NSCLC  cells  and  the  treatment  of  NSCLC
+in smokers.   Combining flavone compounds with chemotherapeutic agents such
+as cisplatin,  which can modulate NSCLC-related signaling pathways,  presents a
+potential strategy for enhancing the anti-NSCLC efficacy of these agents.  As such,
+flavone compounds alone or in synergy with chemotherapeutics could emerge as
+approved medicinal interventions for NSCLC in smokers [95].
+In this review, we will primarily focus on the effects mediated by nicotine binding to
+α7 nAChR. Theα7 nAChR subtype possesses distinctive properties, as outlined in Table 4.
+Table 4.α7nAChR properties.
+α7nAChRReferences
+CHRNA7(Homo sapiens,NACHRA7) is located on chromosome 15q12.13[96]
+CHRNA7is partially duplicated withFAM7A(exons A–E), forming the chimera geneCHRFAM7A.
+Simultaneous transcription ofCHRNA7andCHRFAM7Ageneratesα7 and dupα7 proteins. dupα7 may modulate
+α7-mediated synaptic transmission or cholinergic anti-inflammatory reaction.
+[97–99]
+CHRFAM7Aexists in two orientations with respect toCHRNA7.
+Expression ofCHRFAM7Aalone generates protein expression but no functional receptor.
+[100]
+α7 may be considered a primordial type of receptor because it apparently evolved without additional gene
+duplications.
+[101]
+α7 may operate both in ionotropic and metabotropic modes, leading to CICR and G-protein-associated inositol
+trisphosphate-induced calcium release.
+[102]
+α7 shows high permeability to Ca
+2+
+.
+α7 activates multiple Ca
+2+
+amplification pathways.
+α7 is modulated by extracellular Ca
+2+
+concentrations.
+[103]
+α7 may bind two–five molecules of agonist and modulates cellular functions via phosphorylation and/or via
+Ca
+2+
+-dependent serine/threonine kinases.
+[103]
+α7 is functional without co-assembling with specialized accessory subunits as required by other nAChR subtypes.[103]
+α7 may co-assemble withβ2, forming the functionalα7β2 receptors expressed in human basal forebrain neurons
+and cerebral cortical neurons.
+[104,105]
+Choline is the least potent agonist forα7, with a potency approximately 10-fold lower than Ach.
+α7 choline-activated current may play an important role in Ca
+2+
+homeostasis regulation inα7-expressing cells.
+[87,106]
+The low probability ofα7 being open can be overcome by positive allosteric modulation and serum factors,
+leading to the generation of excitotoxic currents at physiological temperatures.
+[107,108]
+The activity of RIC-3 is critical for the folding, maturation and functional expression of nAChR.α7 needs RIC-3
+activity for biogenesis and cell-surface expression.
+[109–111]
+α7 requires NACHO, a small multi-pass transmembrane protein enriched in neuronal ER, in combination with
+RIC-3 for proper assembly.
+[112]
+Since great amounts ofα7 also remain improperly assembled in the presence of RIC-3, it has been suggested that
+additional chaperone such as cholinergic ligands may promote theα7 assembly.
+[113]
+
+Int. J. Mol. Sci.2023,24, 1457012 of 20
+Table 4.Cont.
+α7nAChRReferences
+α7 is palmitoylated with a stoichiometry of approximately one palmitate/subunit during the assembly in the ER.[114]
+α7 regulates NMDAR, forming a complexα7nAchR/NMDAR via protein–protein interaction.[115,116]
+α7 stimulation is needed for NMDA actions.[117]
+α7 promotes the formation of glutamatergic synapses during development.[118]
+The endogenous “prototoxin” LYNX1, belonging to the Ly6 protein family, bindsα7 within the extracellular
+domain, leaving the classical binding site for agonists and competitive antagonists ofα7 nAChR unoccupied.
+[119]
+The prototoxin SLURP-1 is a positive allosteric modulator ofα7.[120]
+α7nAChR is the major nicotinic subtype that is highly expressed in the brain (olfactory bulb, cerebral cortex,
+hippocampus, hypothalamus and amygdale), as well as in non-neuronal cells (epithelial, immunological, etc.).
+[71,121–123]
+The 3D structure of humanα7nAChR is still to be elucidated.[124]
+The specific effects induced by nicotine followingα7 nAChR activation are diverse
+when considering human airway epithelial cells, whether tumoral or non-affected. These ef-
+fects include:
+1.Increase inα7 nAChR expression at both mRNA and protein levels [14].
+2.Elevation of intracellular calcium ions (Ca
+2+
+) [14,103].
+3.Upregulation of ACE2 expression at both mRNA and protein levels [54,78,91].
+4.Activation of signaling cascades such as ERK/MAPK and Phospho-p38 [14,54].
+5.Augmentation of proliferation markers like Ki67 and EGFR/EGFR [14,54].
+6.Reduction in markers of senescence,  such as SA-β-Gal activity and induction of
+apoptosis markers, including p53/phospho-p53 [54].
+7.Induction of EMT (epithelial–mesenchymal transition): decrease in E-Cadherin, in-
+crease in Fibronectin (FN), increase in Vimentin [25,54].
+8.Increase in markers of neo-angiogenesis, such as VEGF [30,54].  The downstream
+pathways activated by nicotine, promoting the proliferation, migration, and invasion
+of airway epithelial cancer cells, as well as of other cancer cell type (i.e., pancreatic [31]).
+ultimately resulting in a transition toward a more severe neoplastic phenotype.
+2.4. Ultrastructure of Human Adenocarcinoma Cell Line A549 Treated with Nicotine
+This section offers a comprehensive insight into the ultrastructural effects brought
+about by nicotine, describing the observations made using transmission electron microscopy
+(TEM) in recent studies. Several studies have explored the ultrastructural alterations in-
+duced by nicotine in various types of cell. For instance, in human periodontal ligament
+stem cells, nicotine was observed to activateα7-nAChR. This activation led to the upreg-
+ulation of nuclear paraspeckle assembly transcript 1 (NEAT1), a nuclear-enriched long
+non-coding RNA (lncRNA) that plays a critical role as a scaffolding factor for nuclear
+paraspeckles. Nicotine-inducedNEAT1upregulation results in the suppression of its func-
+tional target gene,STX17. This phenomenon contributes to the blockage of autophagy flux
+and the production of inflammation factors within human periodontal ligament stem cells
+(PDLSCs) [125]. Given the role played by nicotine in the proliferation of human lung tumor
+cells, a thorough ultrastructural analysis of the effects caused by nicotine in these cells is
+important. As a prototype, human adenocarcinoma cells A549 were chosen.
+The ultrastructure of untreated human adenocarcinoma cells A549 cells revealed the
+presence of two distinct cell subpopulations as reported in Sansone et al. [79]. The first sub-
+population consisted primarily of well-organized monolayers resembling type 1 pneumo-
+cytes. The second subpopulation mainly consisted of cells resembling type 2 pneumocytes,
+characterized by the presence of basal and apical poles and large osmiophilic lipid granules.
+These granules contained unsaturated lipid precursors of surfactant and were primarily
+associated with the Golgi apparatus and endoplasmic reticulum. The mitochondria in the
+
+Int. J. Mol. Sci.2023,24, 1457013 of 20
+cells appeared well preserved and exhibited a typical orthodox form, with a higher abun-
+dance observed in more differentiated cells. The osmiophilic lipid bodies were often closely
+associated with the apical pole of the plasma membrane, suggesting their involvement in
+secretion or release into the extracellular space within membrane-bound vesicles [79].
+Following nicotine exposure at 0.1μM for 48 h, A549 cells underwent three main mod-
+ifications while maintaining their overall preservation and organization [79]. Firstly, the
+cell area appeared to be substantially increased, with enlarged nuclei and cytoplasm, in-
+dicating a hypertrophic variation. Secondly, the cytoplasm contained a higher number of
+osmiophilic lipid bodies compared to untreated cells. Lastly, the occurrence of cells lacking
+osmiophilic granules, similar to type 1 pneumocytes, was relatively rare or diminished.
+Three types of granules were identified: very dense and homogeneous granules, granules
+with reduced density and homogeneity, and vacuoles containing myelin-like osmiophilic
+membranes, indicating the final stages of cell differentiation [79].  The majority of cells
+showed a cytoplasm with a large nucleus.  The mitochondria appeared numerous and
+well preserved.  The cytoplasm contained a larger number of osmiophilic lipid bodies.
+Three types of granules were found:  very dense and homogeneous;  low density and
+homogeneous; and vacuoles containing myelin-like osmiophilic membranes [79].
+3. Discussion
+Nicotine  is  widely  acknowledged  as  the  psychoactive  substance  found  in  the  to-
+bacco plant, which sustains tobacco addiction by binding to nicotinic acetylcholine re-
+ceptors (nAChRs). This binding process facilitates the release of neurotransmitters such
+as dopamine, glutamate, and gamma-aminobutyric acid (GABA), thereby mediating the
+intricate effects of nicotine in individuals who use tobacco [5–8]. Nicotine has a long history
+of use, dating back thousands of years before the Common Era (CE). Initially, its use can be
+traced back to religious rituals and ceremonies. It was often employed in spiritual practices
+and cultural traditions by indigenous peoples in various parts of the world.  Over time,
+the recreational use of nicotine emerged, as people began to discover its stimulating and
+mood-altering effects. The consumption of tobacco, which contains nicotine, became popu-
+lar for its recreational and social aspects (see Table 1). In the years following World War I, a
+growing body of scientific evidence began to link tobacco use with various health issues,
+including cancer. As this evidence accumulated, awareness of the harmful effects of tobacco
+grew, and public health concerns led to increased regulation of tobacco use.
+More recently, extensive research has implicated nicotine in a wide range of biological
+processes,  as summarized in Table 4.   Figure 1 presents a schematic representation of
+nicotine’s effects, including its metabolism.
+The discovery of nicotine receptors on non-neuronal epithelial cells present in different
+organs has shed light on the diverse biological effects of nicotine,  particularly its role
+in cell division and proliferation.  Moreover, nicotine has been found to stimulate neo-
+angiogenesis, which refers to the formation of new blood vessels. This process is crucial for
+tissue growth and repair, but has also been implicated in various pathological conditions,
+including cancer.
+Recent findings suggest a potential link between nicotine and the severity of COVID-
+19. It has been observed that nicotine, through the activation ofτ7-nAChR, can increase
+the expression of ACE2 (angiotensin-converting enzyme 2).  ACE2 is the receptor that
+the SARS-CoV-2 virus uses to enter human cells. This finding has raised concerns about
+the potential implications for individuals who smoke tobacco or use nicotine products.
+If nicotine increases the expression of ACE2, it could theoretically enhance the susceptibility
+to SARS-CoV-2 infection and potentially worsen the severity of COVID-19 symptoms in
+smokers [75–78].
+
+Int. J. Mol. Sci.2023,24, 1457014 of 20
+Int. J. Mol. Sci. 2023, 24, x FOR PEER REVIEW 15  of  22  
+ 
+ 
+ 
+Figure 1. Schematic representation of nicotine’s effects. Nicotine is a tertiary amine consisting of a 
+pyridine  and  a  pyrrolidine  ring.  (S)-nicotine,  which  is  found  in  tobacco,  selectively  binds  to  nA-
+ChRs  in  a  stereoselective  manner.  The  nAChR  complex  comprises  five  subunits  and  is  present  in  
+both  neuronal  and  non-neuronal  cells.  There  are  up  to  nine  α  subunits  (α2  to  α10)  and  three  β 
+subunits (β2 to β4). The most prevalent receptor subtypes in the human brain are α4β2, α3β4, and 
+α7 (homomeric). α4β2* (the asterisk indicates the possible presence of other subunits in the recep-
+tor)  is  the  predominant  subtype  in  the  human  brain,  and  is  believed  to  be  the  primary  receptor  
+responsible  for  nicotine  dependence.  The  α3β4  nAChR  is  thought  to  mediate  the  cardiovascular  
+effects of nicotine, while α7 is the most abundant in non-neuronal cells and mediates nicotine’s bi-
+ological effects, such as cell proliferation, neo-angiogenesis, and resistance to drug-induced apop-
+tosis.  Despite  their  diversity,  all  mammalian  nAChR  subtypes  are  permeable  to  Na
++
+,  K
++
+,  and  Ca
+2+
+ 
+ions. nAChRs can exist in different conformational states, including closed, open, and conducting 
+states (activated by ligand binding such as Ach or nicotine), as well as desensitized states (closed 
+and unresponsive to ligand binding). The physiological ligand for nAChRs is ACh. When ACh or 
+nicotine (a receptor agonist) binds to the receptor, the ion channel briefly opens, allowing the flow 
+of cations and altering the membrane potential, typically resulting in depolarization. The channel 
+can then return to its resting state (closed and responsive to activation) or enter a desensitized state, 
+where  it  is  unresponsive  to  ACh,  nicotine,  or  other  agonists.  Nicotine  is  rapidly  and  extensively  
+metabolized by the liver, primarily by the liver enzyme CYP2A6 (and to a lesser extent by CYP2B6 
+and CYP2E1), to form cotinine. Cotinine is subsequently metabolized exclusively or nearly exclu-
+sively  to  trans-3′-hydroxycotinine  (3HC)  by  CYP2A6.  The  half-life  of  nicotine  averages  approxi-
+mately 2 h, while the half-life of cotinine averages around 16 h. For more comprehensive explana-
+tions and references, please refer to the accompanying test. 
+Figure 1.Schematic representation of nicotine’s effects.   Nicotine is a tertiary amine consisting
+of a pyridine and a pyrrolidine ring.  (S)-nicotine, which is found in tobacco, selectively binds to
+nAChRs in a stereoselective manner. The nAChR complex comprises five subunits and is present
+in both neuronal and non-neuronal cells.  There are up to nineαsubunits (α2 toα10) and threeβ
+subunits (β2 toβ4). The most prevalent receptor subtypes in the human brain areα4β2,α3β4, andα7
+(homomeric).α4β2* (the asterisk indicates the possible presence of other subunits in the receptor) is
+the predominant subtype in the human brain, and is believed to be the primary receptor responsible
+for nicotine dependence. Theα3β4 nAChR is thought to mediate the cardiovascular effects of nicotine,
+whileα7 is the most abundant in non-neuronal cells and mediates nicotine’s biological effects, such
+as cell proliferation,  neo-angiogenesis,  and resistance to drug-induced apoptosis.   Despite their
+diversity, all mammalian nAChR subtypes are permeable to Na
++
+, K
++
+, and Ca
+2+
+ions. nAChRs can
+exist in different conformational states, including closed, open, and conducting states (activated by
+ligand binding such as Ach or nicotine), as well as desensitized states (closed and unresponsive to
+ligand binding). The physiological ligand for nAChRs is ACh. When ACh or nicotine (a receptor
+agonist)  binds  to  the  receptor,  the  ion  channel  briefly  opens,  allowing  the  flow  of  cations  and
+altering the membrane potential, typically resulting in depolarization. The channel can then return
+to its resting state (closed and responsive to activation) or enter a desensitized state, where it is
+unresponsive to ACh, nicotine, or other agonists. Nicotine is rapidly and extensively metabolized
+by the liver, primarily by the liver enzyme CYP2A6 (and to a lesser extent by CYP2B6 and CYP2E1),
+to form cotinine.  Cotinine is subsequently metabolized exclusively or nearly exclusively to trans-
+3
+′
+-hydroxycotinine (3HC) by CYP2A6. The half-life of nicotine averages approximately 2 h, while
+the half-life of cotinine averages around 16 h. For more comprehensive explanations and references,
+please refer to the accompanying test.
+
+Int. J. Mol. Sci.2023,24, 1457015 of 20
+Many smoking individuals suffer from respiratory or cardiovascular diseases. The pres-
+ence of COPD is common in smokers with frequent exacerbations. These patients, after
+the acute phase, require rehabilitation programs. These programs should be supported by
+thorough education about the damage caused by tobacco smoking. Additionally, the effects
+of nicotine must be well understood in order to achieve an effective rehabilitation process.
+Ongoing research is crucial for gaining a comprehensive understanding of the intricate
+biological effects of nicotine and its potential involvement in various cellular processes
+and diseases.  Further investigation is necessary to fully elucidate the mechanisms and
+consequences of nicotine’s actions on human health. However, it is important to emphasize
+that smoking habits are highly dangerous for individuals and public health. With smoking
+being associated with significant morbidity and mortality worldwide.
+Implementing and enforcing effective public health policies is essential for addressing
+the harmful effects of smoking.  This can include the adoption of laws or regulations,
+the creation of smoking prevention and cessation programs, or the implementation of
+awareness campaigns.
+The enforcement aspect involves the rigorous application of these policies and mea-
+sures. This means ensuring that smoking-related laws and rules are adhered to and that
+there are consequences for those who violate them, for example, the enforcement of smok-
+ing bans in public places through penalties for anyone who disregards them.
+In brief:
+Effective public health policies: These are public health policies that are effective at
+reducing smoking and its related harms. These can include policies that encourage people
+to quit smoking, reduce access to tobacco products, or promote a healthy lifestyle.
+Harmful effects of smoking:  The harmful effects of smoking include the negative
+health consequences associated with smoking, including lung diseases, heart diseases,
+cancer, and many other health conditions.  These harmful effects represent a significant
+public health threat.
+In essence, this study emphasizes that in order to reduce the harmful effects of smoking
+on people’s health and on society as a whole, it is necessary to have effective public health
+policies that are rigorously implemented and enforced.  These policies can help prevent
+smoking, promote cessation, and protect people’s health. Furthermore, providing accessible
+support and resources for individuals looking to quit smoking is crucial for improving
+public health outcomes.
+4. Materials and Methods
+Major databases, including Medline, Scopus, and Web of Science, were used to discuss:
+1.The biosynthesis and accumulation of nicotine in tobacco plants with a focus on its
+role as a defense against predatory insects.
+2.
+The interaction of nicotine with nicotinic acetylcholine receptors (nAChRs) and its
+downstream effects.
+5. Conclusions
+Nicotine is a highly addictive and dangerous substance.  Governments, healthcare
+organizations, and society at large should prioritize public health initiatives to combat
+smoking and reduce the associated risks. By implementing comprehensive strategies, it is
+possible to protect individuals from the harmful effects of smoking and strive towards a
+healthier future for everyone.
+Funding:This research received no external funding.
+Acknowledgments:
+The work was supported by current research funding from the Ministry of
+Health (Ricerca Corrente), Rome, Italy, to Patrizia Russo.
+Conflicts of Interest:The authors declare no conflict of interest.
+
+Int. J. Mol. Sci.2023,24, 1457016 of 20
+References
+1.Reitsma, M.B.; Kendrick, P.J.; Ababneh, E.; Abbafati, C.; Abbasi-Kangevari, M.; Abdoli, A.; Abedi, A.; Abhilash, E.S.; Abila, D.B.;
+Aboyans, V.; et al. Spatial, Temporal, and Demographic Patterns in Prevalence of Smoking Tobacco Use and Attributable Disease
+Burden in 204 Countries and Territories, 1990–2019: A Systematic Analysis from the Global Burden of Disease Study 2019.Lancet
+2021,397, 2337–2360. [CrossRef] [PubMed]
+2.
+American Psychiatric Association.The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5-Tr), 5th ed.;
+American Psychiatric Association: Washington, DC, USA, 2013.
+3.
+Hall, B.J.; Wells, C.; Allenby, C.; Lin, M.Y.; Hao, I.; Marshall, L.; Rose, J.E.; Levin, E.D. Differential Effects of Non-Nicotine Tobacco
+Constituent Compounds on Nicotine Self-Administration in Rats.Pharmacol. Biochem. Behav.2014,120, 103–108. [CrossRef]
+4.Russo, P.; Nastrucci, C.; Alzetta, G.; Szalai, C. Tobacco Habit:  Historical, Cultural, Neurobiological, and Genetic Features of
+People’s Relationship with an Addictive Drug.Perspect. Biol. Med.2011,54, 557–577. [CrossRef] [PubMed]
+5.Wittenberg, R.E.; Wolfman, S.L.; De Biasi, M.; Dani, J.A. Nicotinic Acetylcholine Receptors and Nicotine Addiction:  A Brief
+Introduction.Neuropharmacology2020,177, 108256. [CrossRef] [PubMed]
+6.Le Foll, B.; Piper, M.E.; Fowler, C.D.; Tonstad, S.; Bierut, L.; Lu, L.; Jha, P.; Hall, W.D. Tobacco and Nicotine Use.Nat. Rev. Dis.
+Primers2022,8, 19. [CrossRef] [PubMed]
+7.Benowitz, N.L. Pharmacology of Nicotine: Addiction, Smoking-Induced Disease, and Therapeutics.Annu. Rev. Pharmacol. Toxicol.
+2009,49, 57–71. [CrossRef]
+8.
+Tiwari, R.K.; Sharma, V.; Pandey, R.K.; Shukla, S.S. Nicotine Addiction: Neurobiology and Mechanism.J. Pharmacopunct.2020,23,
+1–7. [CrossRef]
+9.
+Prochaska, J.J.; Benowitz, N.L. The Past, Present, and Future of Nicotine Addiction Therapy.Annu. Rev. Med.2016,67, 467–486.
+[CrossRef]
+10.
+Konno, S.; Chiao, J.W.; Wu, J.M. Effects of Nicotine on Cellular Proliferation, Cell Cyclephase Distribution, and Macromolecular
+Synthesis in Human Promyelocytic HL-60 Leukemia Cells.Cancer Lett.1986,33, 91–97. [CrossRef]
+11.Bishun, N.P.; Lloyd, N.; Raven, R.W.; Williams, D.C. The in Vitro and in Vivo Cytogenetic Effects of Nicotine.Acta Biol. Acad. Sci.
+Hung.1972,23, 175–180.
+12.Riebe, M.; Westphal, K. Studies on the Induction of Sister-Chromatid Exchanges in Chinese Hamster Ovary Cells by Various
+Tobacco Alkaloids.Mutat. Res./Genet. Toxicol.1983,124, 281–286. [CrossRef] [PubMed]
+13.Trivedi, A.H.; Dave, B.J.; Adhvaryu, S.G. Assessment of Genotoxicity of Nicotine Employing in Vitro Mammalian Test System.
+Cancer Lett.1990,54, 89–94. [CrossRef] [PubMed]
+14.Cardinale, A.; Nastrucci, C.; Cesario, A.; Russo, P. Nicotine: Specific Role in Angiogenesis, Proliferation and Apoptosis.Crit. Rev.
+Toxicol.2012,42, 68–89. [CrossRef] [PubMed]
+15.Catassi, A.; Servent, D.; Paleari, L.; Cesario, A.; Russo, P. Multiple Roles of Nicotine on Cell Proliferation and Inhibition of
+Apoptosis: Implications on Lung Carcinogenesis.Mutat. Res./Rev. Mutat. Res.2008,659, 221–231. [CrossRef] [PubMed]
+16.Russo, P.; Cardinale, A.; Margaritora, S.; Cesario, A. Nicotinic Receptor and Tobacco-Related Cancer.Life Sci.2012,91, 1087–1092.
+[CrossRef]
+17.Russo, P.; Bufalo, A.; Milic, M.; Salinaro, G.; Fini, M.; Cesario, A. Cholinergic Receptors as Target for Cancer Therapy in a Systems
+Medicine Perspective.CMM2014,14, 1126–1138. [CrossRef]
+18.Trombino, S.; Bisio, A.; Catassi, A.; Cesario, A.; Falugi, C.; Russo, P. Role of the Non-Neuronal Human Cholinergic System in
+Lung Cancer and Mesothelioma: Possibility of New Therapeutic Strategies.CMCACA2004,4, 535–542. [CrossRef]
+19.
+Tyagi, A.; Sharma, S.; Wu, K.; Wu, S.-Y.; Xing, F.; Liu, Y.; Zhao, D.; Deshpande, R.P.; D’Agostino, R.B.; Watabe, K. Nicotine
+Promotes Breast Cancer Metastasis by Stimulating N2 Neutrophils and Generating Pre-Metastatic Niche in Lung.Nat. Commun.
+2021,12, 474. [CrossRef]
+20.
+Murphy, S.E. Biochemistry of Nicotine Metabolism and Its Relevance to Lung Cancer.J. Biol. Chem.2021,296, 100722. [CrossRef]
+21.Santoro, A.; Tomino, C.; Prinzi, G.; Lamonaca, P.; Cardaci, V.; Fini, M.; Russo, P. Tobacco Smoking: Risk to Develop Addiction,
+Chronic Obstructive Pulmonary Disease, and Lung Cancer.Recent Pat. Anti-Cancer Drug Discov.2019,14, 39–52. [CrossRef]
+22.Grozio, A.; Catassi, A.; Cavalieri, Z.; Paleari, L.; Cesario, A.; Russo, P. Nicotine, Lung and Cancer.Anti-Cancer Agents Med. Chem.
+2007,7, 461–466. [CrossRef] [PubMed]
+23.Schuller, H.M. Regulatory Role of theα7nAChR in Cancer.Curr. Drug Targets2012,13, 680–687. [CrossRef] [PubMed]
+24.Khodabandeh, Z.;  Valilo, M.;  Velaei, K.;  Pirpour Tazehkand, A. The Potential Role of Nicotine in Breast Cancer Initiation,
+Development, Angiogenesis, Invasion, Metastasis, and Resistance to Therapy.Breast Cancer2022,29, 778–789.  [CrossRef]
+[PubMed]
+25.Dasgupta, P.; Rizwani, W.; Pillai, S.; Kinkade, R.; Kovacs, M.; Rastogi, S.; Banerjee, S.; Carless, M.; Kim, E.; Coppola, D.; et al.
+Nicotine Induces Cell Proliferation, Invasion and Epithelial-Mesenchymal Transition in a Variety of Human Cancer Cell Lines.
+Int. J. Cancer2009,124, 36–45. [CrossRef]
+26.Carlisle, D.L.; Liu, X.; Hopkins, T.M.; Swick, M.C.; Dhir, R.; Siegfried, J.M. Nicotine Activates Cell-Signaling Pathways through
+Muscle-Type and Neuronal Nicotinic Acetylcholine Receptors in Non-Small Cell Lung Cancer Cells.Pulm. Pharmacol. Ther.2007,
+20, 629–641. [CrossRef]
+
+Int. J. Mol. Sci.2023,24, 1457017 of 20
+27.Zhang, H.; Zhang, G.; Zhang, J.; Xiao, M.; Cui, S.; Wu, S.; Jin, C.; Yang, J.; Lu, X. Transcription Factor SP1 and Oncoprotein
+PPP1R13L Regulate Nicotine-Induced Epithelial-Mesenchymal Transition in Lung Adenocarcinoma via a Feedback Loop.Biochem.
+Pharmacol.2022,206, 115344. [CrossRef]
+28.Jasper, A.E.; Sapey, E.; Thickett, D.R.; Scott, A. Understanding Potential Mechanisms of Harm: The Drivers of Electronic Cigarette-
+Induced Changes in Alveolar Macrophages, Neutrophils, and Lung Epithelial Cells.Am. J. Physiol. Lung Cell. Mol. Physiol.2021,
+321, L336–L348. [CrossRef]
+29.
+Sun, Q.;  Chen, D.;  Raja, A.;  Grunig, G.;  Zelikoff, J.;  Jin, C. Downregulation of Stem-Loop Binding Protein by Nicotine via
+A7-Nicotinic Acetylcholine Receptor and Its Role in Nicotine-Induced Cell Transformation.Toxicol. Sci.2022,189, 186–202.
+[CrossRef]
+30.
+Schaal, C.; Chellappan, S.P. Nicotine-Mediated Cell Proliferation and Tumor Progression in Smoking-Related Cancers.Mol.
+Cancer Res.2014,12, 14–23. [CrossRef]
+31.
+Schaal, C.; Padmanabhan, J.; Chellappan, S. The Role of nAChR and Calcium Signaling in Pancreatic Cancer Initiation and
+Progression.Cancers2015,7, 1447–1471. [CrossRef]
+32.
+Hajiasgharzadeh, K.; Naghipour, B.; Shahabi, P.; Dastmalchi, N.; Alipour, M.R. The role of microRNAs in nicotine signaling.
+EXCLI J.2023,22, 433–450. [CrossRef] [PubMed]
+33.Gould, T.J. Epigenetic and Long-Term Effects of Nicotine on Biology, Behavior, and Health.Pharmacol. Res.2023,192, 106741.
+[CrossRef] [PubMed]
+34.Stolberg, V.B. A Cross-Cultural and Historical Survey of Tobacco Use Among Various Ethnic Groups.J. Ethn. Subst. Abus.2008,
+6, 9–80. [CrossRef] [PubMed]
+35.Buckland, P.C.; Panagiotakopulu, E. Ramses II and the Tobacco Beetle.Antiquity2001,75, 549–556. [CrossRef]
+36.Parsche, F.; Nerlich, A. Presence of Drugs in Different Tissues of an Egyptian Mummy.Fresenius J. Anal. Chem.1995,352, 380–384.
+[CrossRef]
+37.Pearsall, D.M. The Origins of Plant Cultivation in South America. InThe Origins of Agriculture: An International Perspective; Cowan,
+C.W., Watson, P.J., Eds.; Smithsonian Institution Press: Washington, DC, USA, 1992; pp. 173–204.
+38.Carmody, S.B.; Kassabaum, M.C.; Hunt, R.K.; Prodanovich, N.; Elliott, H.; Russ, J. Residue Analysis of Smoking Pipe Fragments
+from the Feltus Archaeological Site, Southeastern North America.J. Archaeol. Sci. Rep.2018,17, 640–649. [CrossRef]
+39.Tushingham, S.; Snyder, C.M.; Brownstein, K.J.; Damitio, W.J.; Gang, D.R. Biomolecular Archaeology Reveals Ancient Origins of
+Indigenous Tobacco Smoking in North American Plateau.Proc. Natl. Acad. Sci. USA2018,115, 11742–11747. [CrossRef] [PubMed]
+40.Loughmiller-Cardinal, J.; Eppich, K. (Eds.)Breath and Smoke Tobacco Use among the Maya; University of New Mexico Press:
+Albuquerque, NM, USA, 2019; 280p.
+41.Pane, R.An Account of the Antiquities of the Indians; Griswold, S.C., Translator; Duke Univ. Press: Durham, NC, USA, 1999.
+42.Gilman, S.L.; Zhou, X.Smoke: A Global History of Smoking; Reakton Books: London, UK, 2004.
+43.
+TOBACCO. Available online: Https://Www.Who.Int/News-Room/Fact-Sheets/Detail/Tobacco (accessed on 7 September 2023).
+44.Tobacco Plant Species. Available online:Https://Www.Britannica.Com/Plant/Common-Tobacco (accessed on 7 September 2023).
+45.Samuels, J. Biodiversity of Food Species of the Solanaceae Family: A Preliminary Taxonomic Inventory of Subfamily Solanoideae.
+Resources2015,4, 277–322. [CrossRef]
+46.Gately, I.Tobacco: A Cultural History of How an Exotic Plant Seduced Civilization; Simon & Schuster: New York, NY, USA, 2001.
+47.Knapp, S.; Chase, M.W.; Clarkson, J.J. Nomenclatural Changes and a New Sectional Classification inNicotiana(Solanaceae).Taxon
+2004,53, 73–82. [CrossRef]
+48.Jassbi, A.R.; Zare, S.; Asadollahi, M.; Schuman, M.C. Ecological Roles and Biological Activities of Specialized Metabolites from
+the GenusNicotiana.Chem. Rev.2017,117, 12227–12280. [CrossRef]
+49.
+Zaynab, M.; Fatima, M.; Abbas, S.; Sharif, Y.; Umair, M.; Zafar, M.H.; Bahadar, K. Role of Secondary Metabolites in Plant Defense
+against Pathogens.Microb. Pathog.2018,124, 198–202. [CrossRef] [PubMed]
+50.Erb, M.; Kliebenstein, D.J. Plant Secondary Metabolites as Defenses, Regulators, and Primary Metabolites: The Blurred Functional
+Trichotomy.Plant Physiol.2020,184, 39–52. [CrossRef] [PubMed]
+51.
+Bonaventure, G. TheNicotiana attenuataLECTIN RECEPTOR KINASE 1 Is Involved in the Perception of Insect Feeding.Plant
+Signal. Behav.2011,6, 2060–2063. [CrossRef] [PubMed]
+52.Li, X.; Baudry, J.; Berenbaum, M.R.; Schuler, M.A. Structural and Functional Divergence of Insect CYP6B Proteins: From Specialist
+to Generalist Cytochrome P450.Proc. Natl. Acad. Sci. USA2004,101, 2939–2944. [CrossRef]
+53.Benowitz, N.L.; Hukkanen, J.; Jacob, P. Nicotine Chemistry, Metabolism, Kinetics and Biomarkers. InNicotine Psychopharmacology;
+Henningfield, J.E., London, E.D., Pogun, S., Eds.; Handbook of Experimental Pharmacology; Springer:  Berlin/Heidelberg,
+Germany, 2009; Volume 192, pp. 29–60. ISBN 978-3-540-69246-1.
+54.Lupacchini, L.; Maggi, F.; Tomino, C.; De Dominicis, C.; Mollinari, C.; Fini, M.; Bonassi, S.; Merlo, D.; Russo, P. Nicotine Changes
+Airway Epithelial Phenotype and May Increase the SARS-CoV-2 Infection Severity.Molecules2020,26, 101. [CrossRef]
+55.National Center for Biotechnology Information. “PubChem Compound Summary for CID 89594, Nicotine.” PubChem. Available
+online: Https://Pubchem.Ncbi.Nlm.Nih.Gov/Compound/Nicotine. (accessed on 20 July 2023).
+56.Alkam, T.; Nabeshima, T. Molecular Mechanisms for Nicotine Intoxication.Neurochem. Int.2019,125, 117–126. [CrossRef]
+57.
+Mayer, B. How Much Nicotine Kills a Human? Tracing Back the Generally Accepted Lethal Dose to Dubious Self-Experiments in
+the Nineteenth Century.Arch. Toxicol.2014,88, 5–7. [CrossRef]
+
+Int. J. Mol. Sci.2023,24, 1457018 of 20
+58.Matta, S.G.; Balfour, D.J.; Benowitz, N.L.; Boyd, R.T.; Buccafusco, J.J.; Caggiula, A.R.; Craig, C.R.; Collins, A.C.; Damaj, M.I.;
+Donny, E.C.; et al. Guidelines on Nicotine Dose Selection for in Vivo Research.Psychopharmacology2007,190, 269–319. [CrossRef]
+59.Garduño-Sánchez, M.A.; de Jesus-Bonilla, V.; Perea, S.; Miranda-Gamboa, R.; Herrera-García, A.; De la Maza Benignos, M.;
+Ornelas-García, C.P. Mitochondrial Phylogeography and Molecular Evolution of the Rhodopsin Visual Pigment in Troglobitic
+Populations ofAstyanax Mexicanus(De Filippi, 1853).Zool. Res.2023,44, 761–775. [CrossRef]
+60.Ho, T.N.T.; Abraham, N.; Lewis, R.J. Structure-Function of Neuronal Nicotinic Acetylcholine Receptor Inhibitors Derived From
+Natural Toxins.Front. Neurosci.2020,14, 609005. [CrossRef]
+61.
+Pawson, A.J.; Sharman, J.L.; Benson, H.E.; Faccenda, E.; Alexander, S.P.H.; Buneman, O.P.; Davenport, A.P.; McGrath, J.C.; Peters,
+J.A.; Southan, C.; et al. The IUPHAR/BPS Guide to PHARMACOLOGY: An Expert-Driven Knowledgebase of Drug Targets and
+Their Ligands.Nucl. Acids Res.2014,42, D1098–D1106. [CrossRef]
+62.Wessler, I.; Kirkpatrick, C.J. Acetylcholine beyond Neurons: The Non-Neuronal Cholinergic System in Humans: Non-Neuronal
+Cholinergic System in Humans.Br. J. Pharmacol.2008,154, 1558–1571. [CrossRef]
+63.Neubig, R.R.;  Spedding, M.;  Kenakin, T.;  Christopoulos, A. International Union of Pharmacology Committee on Receptor
+Nomenclature and Drug Classification. XXXVIII. Update on Terms and Symbols in Quantitative Pharmacology.Pharmacol. Rev.
+2003,55, 597–606. [CrossRef]
+64.Alexander, S.P.; Peters, J.A.; Kelly, E.; Marrion, N.V.; Faccenda, E.; Harding, S.D.; Pawson, A.J.; Sharman, J.L.; Southan, C.;
+Davies, J.A.; et al. THE CONCISE GUIDE TO PHARMACOLOGY 2017/18: Ligand-gated Ion Channels.Br. J Pharmacol.2017,
+174, S130–S159. [CrossRef]
+65.
+Albuquerque, E.X.; Pereira, E.F.R.; Alkondon, M.; Rogers, S.W. Mammalian Nicotinic Acetylcholine Receptors: From Structure to
+Function.Physiol. Rev.2009,89, 73–120. [CrossRef] [PubMed]
+66.Bertrand, D.; Terry, A.V. The Wonderland of Neuronal Nicotinic Acetylcholine Receptors.Biochem. Pharmacol.2018,151, 214–225.
+[CrossRef]
+67.Dani, J.A. Neuronal Nicotinic Acetylcholine Receptor Structure and Function and Response to Nicotine. InInternational Review of
+Neurobiology; Elsevier: Amsterdam, The Netherlands, 2015; Volume 124, pp. 3–19. ISBN 978-0-12-801583-4.
+68.Delgado-Vélez, M.; Quesada, O.; Villalobos-Santos, J.C.; Maldonado-Hernández, R.; Asmar-Rovira, G.; Stevens, R.C.; Lasalde-
+Dominicci, J.A. Pursuing High-Resolution Structures of Nicotinic Acetylcholine Receptors: Lessons Learned from Five Decades.
+Molecules2021,26, 5753. [CrossRef] [PubMed]
+69.Elgoyhen, A.B. The A9α10 Acetylcholine Receptor:  A Non-Neuronal Nicotinic Receptor.Pharmacol. Res.2023,190, 106735.
+[CrossRef] [PubMed]
+70.Hollenhorst, M.I.;  Krasteva-Christ, G. Nicotinic Acetylcholine Receptors in the Respiratory Tract.Molecules2021,26, 6097.
+[CrossRef]
+71.Grando, S.A.; Kawashima, K.; Kirkpatrick, C.J.; Meurs, H.; Wessler, I. The Non-Neuronal Cholinergic System: Basic Science,
+Therapeutic Implications and New Perspectives.Life Sci.2012,91, 969–972. [CrossRef]
+72.Paleari, L.; Grozio, A.; Cesario, A.; Russo, P. The Cholinergic System and Cancer.Semin. Cancer Biol.2008,18, 211–217. [CrossRef]
+[PubMed]
+73.Nastrucci, C.; Russo, P. 7 nAChR in Airway Respiratory Epithelial Cells.Curr. Drug Targets2012,13, 666–670.  [CrossRef]
+[PubMed]
+74.Olds, J.L.; Kabbani, N. Is Nicotine Exposure Linked to Cardiopulmonary Vulnerability to COVID-19 in the General Population?
+FEBS J.2020,287, 3651–3655. [CrossRef] [PubMed]
+75.Sifat, A.E.; Nozohouri, S.; Villalba, H.; Vaidya, B.; Abbruscato, T.J. The Role of Smoking and Nicotine in the Transmission and
+Pathogenesis of COVID-19.J. Pharmacol. Exp. Ther.2020,375, 498–509. [CrossRef] [PubMed]
+76.
+Gallus, S.; Bosetti, C.; Gorini, G.; Stival, C.; Boffi, R.; Lugo, A.; Carreras, G.; Veronese, C.; Santucci, C.; Pacifici, R.; et al.  The
+Association of Tobacco Smoking, Second-Hand Smoke, and Novel Tobacco Products With COVID-19 Severity and Mortality in
+Italy: Results From the COSMO-IT Study.J. Epidemiol.2023,33, 367–371. [CrossRef]
+77.Gallus, S.; Scala, M.; Possenti, I.; Jarach, C.M.; Clancy, L.; Fernandez, E.; Gorini, G.; Carreras, G.; Malevolti, M.C.;Commar, A.; et al.The
+Role of Smoking in COVID-19 Progression: A Comprehensive Meta-Analysis.Eur. Respir. Rev.2023,32, 220191. [CrossRef]
+78.Leung, J.M.; Niikura, M.; Yang, C.W.T.; Sin, D.D. COVID-19 and COPD.Eur. Respir. J.2020,56, 2002108. [CrossRef]
+79.Sansone, L.; De Iure, A.; Cristina, M.; Belli, M.; Vitiello, L.; Marcolongo, F.; Rosellini, A.; Macera, L.; Spezia, P.G.; Tomino, C.; et al.
+Nicotine in Combination with SARS-CoV-2 Affects Cells Viability, Inflammatory Response and Ultrastructural Integrity.Int. J.
+Mol. Sci.2022,23, 9488. [CrossRef]
+80.Zoli, M.; Pistillo, F.; Gotti, C. Diversity of Native Nicotinic Receptor Subtypes in Mammalian Brain.Neuropharmacology2015,
+96, 302–311. [CrossRef]
+81.Zoli, M.; Pucci, S.; Vilella, A.; Gotti, C. Neuronal and Extraneuronal Nicotinic Acetylcholine Receptors.Curr. Neuropharmacol.
+2018,16, 338–349. [CrossRef]
+82.Natarajan, K.; Mukhtasimova, N.; Corradi, J.; Lasala, M.; Bouzat, C.; Sine, S.M. Mechanism of Calcium Potentiation of the A7
+Nicotinic Acetylcholine Receptor.J. Gen. Physiol.2020,152, e202012606. [CrossRef]
+83.Centner, A.M.; Bhide, P.G.; Salazar, G. Nicotine in Senescence and Atherosclerosis.Cells2020,9, 1035. [CrossRef]
+84.
+Benowitz,  N.L.;  Liakoni,  E. Tobacco Use Disorder and Cardiovascular Health.Addiction2022,117,  1128–1138.  [CrossRef]
+[PubMed]
+
+Int. J. Mol. Sci.2023,24, 1457019 of 20
+85.Ulloa, L. The Vagus Nerve and the Nicotinic Anti-Inflammatory Pathway.Nat. Rev. Drug Discov.2005,4, 673–684. [CrossRef]
+[PubMed]
+86.
+Wang, Q.; Du, W.; Wang, H.; Geng, P.; Sun, Y.; Zhang, J.; Wang, W.; Jin, X. Nicotine’s Effect on Cognition, a Friend or Foe?Prog.
+Neuro-Psychopharmacol. Biol. Psychiatry2023,124, 110723. [CrossRef] [PubMed]
+87.
+Papke, R.L.; Porter Papke, J.K. Comparative Pharmacology of Rat and Human A7 nAChR Conducted with Net Charge Analysis:
+Pharmacology of Rat and Humanα7AChR.Br. J. Pharmacol.2002,137, 49–61. [CrossRef]
+88.
+Papke, R.L.; Horenstein, N.A. Therapeutic Targeting ofα7 Nicotinic Acetylcholine Receptors.Pharmacol. Rev.2021,73, 1118–1149.
+[CrossRef]
+89.Burns, L.H.; Pei, Z.; Wang, H. Targeting A7 Nicotinic Acetylcholine Receptors and Their Protein Interactions in Alzheimer’s
+Disease Drug Development.Drug Dev. Res.2023,84, ddr.22085. [CrossRef]
+90.Benowitz, N.L.;  Bernert, J.T.;  Foulds, J.;  Hecht, S.S.;  Jacob, P.;  Jarvis, M.J.;  Joseph, A.;  Oncken, C.;  Piper, M.E. Biochemical
+Verification of Tobacco Use and Abstinence: 2019 Update.Nicotine Tob. Res.2020,22, 1086–1097. [CrossRef]
+91.Maggi, F.; Rosellini, A.; Spezia, P.G.; Focosi, D.; Macera, L.; Lai, M.; Pistello, M.; De Iure, A.; Tomino, C.; Bonassi, S.; et al.
+Nicotine Upregulates ACE2 Expression and Increases Competence for SARS-CoV-2 in Human Pneumocytes.ERJ Open Res.2021,
+7, 00713–02020. [CrossRef]
+92.Williamson, E.J.; Walker, A.J.; Bhaskaran, K.; Bacon, S.; Bates, C.; Morton, C.E.; Curtis, H.J.; Mehrkar, A.; Evans, D.; Inglesby, P.; et al.
+Factors Associated with COVID-19-Related Death Using OpenSAFELY.Nature2020,584, 430–436. [CrossRef] [PubMed]
+93.Alsharairi, N.A. Insights into the Mechanisms of Action of Proanthocyanidins and Anthocyanins in the Treatment of Nicotine-
+Induced Non-Small Cell Lung Cancer.Int. J. Mol. Sci.2022,23, 7905. [CrossRef] [PubMed]
+94.Ding, K.; Jiang, W.; Zhan, W.; Xiong, C.; Chen, J.; Wang, Y.; Jia, H.; Lei, M. The Therapeutic Potential of Quercetin for Cigarette
+Smoking–Induced Chronic Obstructive Pulmonary Disease: A Narrative Review.Ther. Adv. Respir. Dis.2023,17, 175346662311708.
+[CrossRef] [PubMed]
+95.Alsharairi, N.A. Scutellaria Baicalensis and Their Natural Flavone Compounds as Potential Medicinal Drugs for the Treatment of
+Nicotine-Induced Non-Small-Cell Lung Cancer and Asthma.Int. J. Environ. Res. Public Health2021,18, 5243. [CrossRef]
+96.Riley, B.; Williamson, M.; Collier, D.; Wilkie, H.; Makoff, A. A 3-Mb Map of a Large Segmental Duplication Overlapping the
+A7-Nicotinic Acetylcholine Receptor Gene (CHRNA7) at Human 15q13–Q14.Genomics2002,79, 197–209. [CrossRef]
+97.Locke, D.P.;  Archidiacono, N.;  Misceo, D.;  Cardone, M.;  Deschamps, S.;  Roe, B.;  Rocchi, M.;  Eichler, E.E. Refinement of a
+chimpanzee pericentric inversion breakpoint to a segmental duplication cluster.Genome Biol.2003,4, R50. [CrossRef]
+98.Villiger, Y.; Szanto, I.; Jaconi, S.; Blanchet, C.; Buisson, B.; Krause, K.-H.; Bertrand, D.; Romand, J.-A. Expression of an A7 Duplicate
+Nicotinic Acetylcholine Receptor-Related Protein in Human Leukocytes.J. Neuroimmunol.2002,126, 86–98. [CrossRef]
+99.De Lucas-Cerrillo, A.M.; Maldifassi, M.C.; Arnalich, F.; Renart, J.; Atienza, G.; Serantes, R.; Cruces, J.; Sánchez-Pacheco, A.;
+Andrés-Mateos, E.; Montiel, C. Function of Partially Duplicated Human A7 Nicotinic Receptor Subunit CHRFAM7A Gene.J. Biol.
+Chem.2011,286, 594–606. [CrossRef]
+100.Flomen, R.H.; Shaikh, M.; Walshe, M.; Schulze, K.; Hall, M.-H.; Picchioni, M.; Rijsdijk, F.; Toulopoulou, T.; Kravariti, E.; Murray,
+R.M.; et al. Association between the 2-Bp Deletion Polymorphism in the Duplicated Version of the Alpha7 Nicotinic Receptor
+Gene and P50 Sensory Gating.Eur. J. Hum. Genet.2013,21, 76–81. [CrossRef]
+101.Drisdel, R.C.; Green, W.N. Neuronalα-Bungarotoxin Receptors Are A7 Subunit Homomers.J. Neurosci.2000,20, 133–139.
+[CrossRef]
+102.Kabbani, N.; Nichols, R.A. Beyond the Channel: Metabotropic Signaling by Nicotinic Receptors.Trends Pharmacol. Sci.2018,
+39, 354–366. [CrossRef] [PubMed]
+103.Russo, P.;  Taly, A. A7-Nicotinic Acetylcholine Receptors:  An Old Actor for New Different Roles.Curr. Drug Targets2012,
+13, 574–578. [CrossRef] [PubMed]
+104.Andersen, N.; Corradi, J.; Sine, S.M.; Bouzat, C. Stoichiometry for Activation of Neuronal A7 Nicotinic Receptors.Proc. Natl.
+Acad. Sci. USA.2013,110, 20819–20824. [CrossRef]
+105.Wu, J.; Liu, Q.; Tang, P.; Mikkelsen, J.D.; Shen, J.; Whiteaker, P.; Yakel, J.L. Heteromeric A7β2 Nicotinic Acetylcholine Receptors in
+the Brain.Trends Pharmacol. Sci.2016,37, 562–574. [CrossRef]
+106.Uteshev, V.V.; Meyer, E.M.; Papke, R.L. Regulation of Neuronal Function by Choline and 4OH-GTS-21 Through A7 Nicotinic
+Receptors.J. Neurophysiol.2003,89, 1797–1806. [CrossRef] [PubMed]
+107.Williams, D.K.; Peng, C.; Kimbrell, M.R.; Papke, R.L. Intrinsically Low Open Probability of A7 Nicotinic Acetylcholine Receptors
+Can Be Overcome by Positive Allosteric Modulation and Serum Factors Leading to the Generation of Excitotoxic Currents at
+Physiological Temperatures.Mol. Pharmacol.2012,82, 746–759. [CrossRef] [PubMed]
+108.
+Li, P.; Steinbach, J.H. The Neuronal Nicotinic A4β2 Receptor Has a High Maximal Probability of Being Open: ACh Is Highly
+Efficacious at the A4β2 Receptor.Br. J. Pharmacol.2010,160, 1906–1915. [CrossRef]
+109.Lansdell, S.J.; Gee, V.J.; Harkness, P.C.; Doward, A.I.; Baker, E.R.; Gibb, A.J.; Millar, N.S. RIC-3 Enhances Functional Expression of
+Multiple Nicotinic Acetylcholine Receptor Subtypes in Mammalian Cells.Mol. Pharmacol.2005,68, 1431–1438. [CrossRef]
+110.Alexander, J.K.; Sagher, D.; Krivoshein, A.V.; Criado, M.; Jefford, G.; Green, W.N. Ric-3 Promotes A7 Nicotinic Receptor Assembly
+and Trafficking through the ER Subcompartment of Dendrites.J. Neurosci.2010,30, 10112–10126. [CrossRef]
+111.Halevi, S.; Yassin, L.; Eshel, M.; Sala, F.; Sala, S.; Criado, M.; Treinin, M. Conservation within the RIC-3 Gene Family.J. Biol. Chem.
+2003,278, 34411–34417. [CrossRef]
+
+Int. J. Mol. Sci.2023,24, 1457020 of 20
+112.Matta, J.A.; Gu, S.; Davini, W.B.; Lord, B.; Siuda, E.R.; Harrington, A.W.; Bredt, D.S. NACHO Mediates Nicotinic Acetylcholine
+Receptor Function throughout the Brain.Cell Rep.2017,19, 688–696. [CrossRef]
+113.
+Kuryatov, A.; Mukherjee, J.; Lindstrom, J. Chemical Chaperones Exceed the Chaperone Effects of RIC-3 in Promoting Assembly
+of Functional A7 AChRs.PLoS ONE2013,8, e62246. [CrossRef]
+114.
+Drisdel, R.C.; Manzana, E.; Green, W.N. The Role of Palmitoylation in Functional Expression of Nicotinic A7 Receptors.J. Neurosci.
+2004,24, 10502–10510. [CrossRef]
+115.
+Li, S.; Nai, Q.; Lipina, T.V.; Roder, J.C.; Liu, F.α7nAchR/NMDAR Coupling Affects NMDAR Function and Object Recognition.
+Mol. Brain2013,6, 58. [CrossRef] [PubMed]
+116.Zhang, H.; Li, T.; Li, S.; Liu, F. Cross-Talk between A7 nAchR and NMDAR Revealed by Protein Profiling.J. Proteom.2016,
+131, 113–121. [CrossRef]
+117.Yang, Y.; Paspalas, C.D.; Jin, L.E.; Picciotto, M.R.; Arnsten, A.F.T.; Wang, M. Nicotinic A7 Receptors Enhance NMDA Cognitive
+Circuits in Dorsolateral Prefrontal Cortex.Proc. Natl. Acad. Sci. USA2013,110, 12078–12083. [CrossRef] [PubMed]
+118.Lozada, A.F.; Wang, X.; Gounko, N.V.; Massey, K.A.; Duan, J.; Liu, Z.; Berg, D.K. Glutamatergic Synapse Formation Is Promoted
+by A7-Containing Nicotinic Acetylcholine Receptors.J. Neurosci.2012,32, 7651–7661. [CrossRef] [PubMed]
+119.Lyukmanova, E.N.; Shulepko, M.A.; Buldakova, S.L.; Kasheverov, I.E.; Shenkarev, Z.O.; Reshetnikov, R.V.; Filkin, S.Y.; Kudryavt-
+sev, D.S.; Ojomoko, L.O.; Kryukova, E.V.; et al.  Water-Soluble LYNX1 Residues Important for Interaction with Muscle-Type
+and/or Neuronal Nicotinic Receptors.J. Biol. Chem.2013,288, 15888–15899. [CrossRef]
+120.Slominski, A. Nicotinic Receptor Signaling in Nonexcitable Epithelial Cells:  Paradigm Shifting from Ion Current to Kinase
+Cascade.  Focus on “Upregulation of Nuclear Factor-κB Expression by SLURP-1 Is Mediated byα7 -Nicotinic Acetylcholine
+Receptor and Involves Both Ionic Events and Activation of Protein Kinases”.Am. J. Physiol.-Cell Physiol.2010,299, C885–C887.
+[CrossRef]
+121.Grando, S.A.; Kawashima, K.; Wessler, I. A Historic Perspective on the Current Progress in Elucidation of the Biologic Significance
+of Non-Neuronal Acetylcholine.Int. Immunopharmacol.2020,81, 106289. [CrossRef]
+122.Wessler, I.K.; Kirkpatrick, C.J. Activation of Muscarinic Receptors by Non-Neuronal Acetylcholine.  InMuscarinic Receptors;
+Fryer, A.D., Christopoulos, A., Nathanson, N.M., Eds.; Handbook of Experimental Pharmacology; Springer: Berlin/Heidelberg,
+Germany, 2012; Volume 208, pp. 469–491. ISBN 978-3-642-23273-2.
+123.Kawashima, K.; Fujii, T.; Moriwaki, Y.; Misawa, H.; Horiguchi, K. Non-Neuronal Cholinergic System in Regulation of Immune
+Function with a Focus on A7 nAChRs.Int. Immunopharmacol.2015,29, 127–134. [CrossRef] [PubMed]
+124.Chou, K.-C. Insights from Modelling the 3D Structure of the Extracellular Domain of A7 Nicotinic Acetylcholine Receptor.
+Biochem. Biophys. Res. Commun.2004,319, 433–438. [CrossRef] [PubMed]
+125.Zhang, T.; Yang, K.; Chen, Y.; Jiang, Y.; Zhou, Z.; Liu, J.; Du, Y.; Wang, L.; Han, X.; Wu, X.; et al.  Impaired Autophagy Flux
+by lncRNA NEAT1 Is Critical for Inflammation Factors Production in Human Periodontal Ligament Stem Cells with Nicotine
+Treatment.J. Periodontal Res.2023,58, 70–82. [CrossRef] [PubMed]
+Disclaimer/Publisher’s Note:The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to
+people or property resulting from any ideas, methods, instructions or products referred to in the content.
