@@ -1,6 +1,4 @@
-import { writeFile, mkdir } from 'fs/promises';
-import { join } from 'path';
-import { existsSync } from 'fs';
+import { uploadFile } from '../lib/storage';
 
 export async function POST(request) {
   try {
@@ -25,15 +23,11 @@ export async function POST(request) {
     const bytes = await file.arrayBuffer();
     const buffer = Buffer.from(bytes);
 
-    // Create uploads folder if it doesn't exist
-    const uploadsDir = join(process.cwd(), 'public', 'uploads');
-    if (!existsSync(uploadsDir)) {
-      await mkdir(uploadsDir, { recursive: true });
-    }
-
-    // Save file
-    const path = join(uploadsDir, file.name);
-    await writeFile(path, buffer);
+    // Upload to Supabase Storage
+    await uploadFile('uploads', file.name, buffer, {
+      contentType: file.type,
+      upsert: true
+    });
 
     return Response.json({ 
       success: true, 

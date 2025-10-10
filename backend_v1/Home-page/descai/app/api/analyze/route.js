@@ -1,7 +1,7 @@
-import { readFile, writeFile, mkdir } from 'fs/promises';
+import { readFile } from 'fs/promises';
 import { join } from 'path';
-import { existsSync } from 'fs';
 import OpenAI from 'openai';
+import { downloadFile, deleteFile } from '../lib/storage';
 
 /**
  * Validate score value - must be numeric and between 0 and 1
@@ -153,7 +153,7 @@ function validateReviewData(parsedResult) {
 /**
  * Push review to database using the push-review API
  */
-async function pushReviewToDatabase(reviewFilename) {
+async function pushReviewToDatabase(reviewFilename, reviewData) {
   const result = {
     success: false,
     recordId: null,
@@ -170,7 +170,10 @@ async function pushReviewToDatabase(reviewFilename) {
       headers: {
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ reviewFilename }),
+      body: JSON.stringify({ 
+        reviewFilename,
+        reviewData 
+      }),
     });
 
     const data = await response.json();
@@ -222,20 +225,19 @@ export async function POST(request) {
       );
     }
 
-    // Construct file paths
-    const uploadsDir = join(process.cwd(), 'public', 'uploads');
-    const textFilePath = join(uploadsDir, textFilename);
-
-    // Check if text file exists
-    if (!existsSync(textFilePath)) {
+    // Download the text file from Supabase Storage
+    let textBuffer;
+    try {
+      textBuffer = await downloadFile('uploads', textFilename);
+    } catch (error) {
       return Response.json(
-        { error: 'Text file not found' },
+        { error: 'Text file not found in storage' },
         { status: 404 }
       );
     }
 
-    // Read the text content
-    const textContent = await readFile(textFilePath, 'utf-8');
+    // Convert buffer to text content
+    const textContent = textBuffer.toString('utf-8');
 
     // Read the system prompt
     const promptPath = join(process.cwd(), 'app', 'api', 'analyze', 'prompt.md');
@@ -303,31 +305,29 @@ export async function POST(request) {
       );
     }
 
-    // Create reviews directory if it doesn't exist
-    const reviewsDir = join(process.cwd(), 'public', 'reviews');
-    if (!existsSync(reviewsDir)) {
-      await mkdir(reviewsDir, { recursive: true });
-    }
-
-    // Generate review filename based on the text filename
+    // Generate review filename for database reference
     const baseFilename = textFilename.replace('.txt', '');
     const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
     const reviewFilename = `${baseFilename}_review_${timestamp}.json`;
-    const reviewFilePath = join(reviewsDir, reviewFilename);
-
-    // Save the analysis result locally to reviews folder
-    await writeFile(reviewFilePath, JSON.stringify(parsedResult, null, 2), 'utf-8');
-    console.log(`Review saved locally: ${reviewFilename}`);
 
     // Push review to database via push-review API
-    const dbResult = await pushReviewToDatabase(reviewFilename);
+    const dbResult = await pushReviewToDatabase(reviewFilename, parsedResult);
     
     // Log database operation result
     if (dbResult.success) {
       console.log(`Review successfully pushed to database with ID: ${dbResult.recordId}`);
+      
+      // Clean up: Delete the text file from Storage after successful analysis
+      try {
+        await deleteFile('uploads', textFilename);
+        console.log(`Cleaned up text file from storage: ${textFilename}`);
+      } catch (cleanupError) {
+        console.warn(`Failed to clean up text file: ${cleanupError.message}`);
+        // Don't fail the request if cleanup fails
+      }
     } else {
       console.warn(`Failed to push review to database: ${dbResult.error}`);
-      // Note: We still return success since the file was saved locally
+      // Note: We don't delete the file if DB push failed, in case retry is needed
     }
 
     // Return comprehensive response

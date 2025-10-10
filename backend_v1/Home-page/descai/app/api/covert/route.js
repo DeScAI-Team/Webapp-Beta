@@ -1,6 +1,4 @@
-import { readFile, writeFile, unlink } from 'fs/promises';
-import { join } from 'path';
-import { existsSync } from 'fs';
+import { downloadFile, uploadFile, deleteFile } from '../lib/storage';
 import { convertToPlaintext } from './helper';
 
 export async function POST(request) {
@@ -17,23 +15,19 @@ export async function POST(request) {
       );
     }
 
-    // Construct file path
-    const uploadsDir = join(process.cwd(), 'public', 'uploads');
-    const filePath = join(uploadsDir, filename);
-
-    // Check if file exists
-    if (!existsSync(filePath)) {
-      return Response.json(
-        { error: 'File not found' },
-        { status: 404 }
-      );
-    }
-
     // Get file extension
     const fileExtension = filename.toLowerCase().substring(filename.lastIndexOf('.'));
 
-    // Read the file
-    const buffer = await readFile(filePath);
+    // Download the file from Supabase Storage
+    let buffer;
+    try {
+      buffer = await downloadFile('uploads', filename);
+    } catch (error) {
+      return Response.json(
+        { error: 'File not found in storage' },
+        { status: 404 }
+      );
+    }
 
     // Convert to plaintext
     let plaintext;
@@ -49,13 +43,15 @@ export async function POST(request) {
     // Generate text filename
     const baseFilename = filename.substring(0, filename.lastIndexOf('.'));
     const textFilename = `${baseFilename}.txt`;
-    const textFilePath = join(uploadsDir, textFilename);
 
-    // Save plaintext to file
-    await writeFile(textFilePath, plaintext, 'utf-8');
+    // Upload plaintext to Supabase Storage
+    await uploadFile('uploads', textFilename, Buffer.from(plaintext, 'utf-8'), {
+      contentType: 'text/plain',
+      upsert: true
+    });
 
     // Delete original file after successful conversion
-    await unlink(filePath);
+    await deleteFile('uploads', filename);
 
     // Return response
     return Response.json({

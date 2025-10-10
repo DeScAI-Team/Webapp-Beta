@@ -1,6 +1,3 @@
-import { readFile, readdir } from 'fs/promises';
-import { join } from 'path';
-import { existsSync } from 'fs';
 import { createClient } from '@supabase/supabase-js';
 
 /**
@@ -92,44 +89,15 @@ function prepareReviewPayload(parsedReview, paperId) {
   return payload;
 }
 
-/**
- * GET endpoint - List all available review files
- */
-export async function GET() {
-  try {
-    const reviewsDir = join(process.cwd(), 'public', 'reviews');
-    
-    if (!existsSync(reviewsDir)) {
-      return Response.json({
-        success: true,
-        reviews: []
-      });
-    }
-
-    const files = await readdir(reviewsDir);
-    const reviewFiles = files.filter(f => f.endsWith('.json'));
-
-    return Response.json({
-      success: true,
-      reviews: reviewFiles
-    });
-
-  } catch (error) {
-    console.error('Error listing reviews:', error);
-    return Response.json(
-      { error: error.message || 'Failed to list reviews' },
-      { status: 500 }
-    );
-  }
-}
 
 /**
- * POST endpoint - Push a specific review file to Supabase
+ * POST endpoint - Push review data directly to Supabase
+ * Accepts review data and filename in request body
  */
 export async function POST(request) {
   try {
     const body = await request.json();
-    const { reviewFilename } = body;
+    const { reviewFilename, reviewData } = body;
 
     if (!reviewFilename) {
       return Response.json(
@@ -138,25 +106,17 @@ export async function POST(request) {
       );
     }
 
-    // Read the review file
-    const reviewsDir = join(process.cwd(), 'public', 'reviews');
-    const reviewFilePath = join(reviewsDir, reviewFilename);
-
-    if (!existsSync(reviewFilePath)) {
+    if (!reviewData) {
       return Response.json(
-        { error: 'Review file not found' },
-        { status: 404 }
+        { error: 'No review data provided' },
+        { status: 400 }
       );
     }
 
-    const reviewContent = await readFile(reviewFilePath, 'utf-8');
-    let parsedReview;
-    
-    try {
-      parsedReview = JSON.parse(reviewContent);
-    } catch (parseError) {
+    // Validate review data is an object
+    if (typeof reviewData !== 'object' || reviewData === null) {
       return Response.json(
-        { error: 'Invalid JSON in review file', details: parseError.message },
+        { error: 'Invalid review data format' },
         { status: 400 }
       );
     }
@@ -165,7 +125,7 @@ export async function POST(request) {
     const paperId = extractPaperIdFromReviewFilename(reviewFilename);
 
     // Prepare payload
-    const reviewPayload = prepareReviewPayload(parsedReview, paperId);
+    const reviewPayload = prepareReviewPayload(reviewData, paperId);
 
     // Insert into Supabase
     const supabase = getSupabaseClient();
@@ -201,7 +161,7 @@ export async function POST(request) {
       message: 'Review successfully pushed to database',
       recordId: insertedReview?.id,
       paperId: paperId,
-      title: parsedReview.title
+      title: reviewData.title
     });
 
   } catch (error) {
